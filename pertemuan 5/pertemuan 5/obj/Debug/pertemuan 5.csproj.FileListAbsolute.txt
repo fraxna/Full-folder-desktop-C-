@@ -1,0 +1,8 @@
+D:\rodok penting\pertemuan 5\pertemuan 5\bin\Debug\pertemuan 5.exe.config
+D:\rodok penting\pertemuan 5\pertemuan 5\bin\Debug\pertemuan 5.exe
+D:\rodok penting\pertemuan 5\pertemuan 5\bin\Debug\pertemuan 5.pdb
+D:\rodok penting\pertemuan 5\pertemuan 5\obj\Debug\pertemuan 5.csproj.AssemblyReference.cache
+D:\rodok penting\pertemuan 5\pertemuan 5\obj\Debug\pertemuan 5.csproj.CoreCompileInputs.cache
+D:\rodok penting\pertemuan 5\pertemuan 5\obj\Debug\pertemuan 5.exe
+D:\rodok penting\pertemuan 5\pertemuan 5\obj\Debug\pertemuan 5.pdb
+D:\rodok penting\pertemuan 5\pertemuan 5\obj\Debug\pertemuan 5.exe.config

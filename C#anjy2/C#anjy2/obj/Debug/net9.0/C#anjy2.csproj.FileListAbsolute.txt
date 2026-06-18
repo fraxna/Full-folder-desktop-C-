@@ -1,0 +1,14 @@
+D:\rodok penting\C#anjy2\C#anjy2\bin\Debug\net9.0\C#anjy2.exe
+D:\rodok penting\C#anjy2\C#anjy2\bin\Debug\net9.0\C#anjy2.deps.json
+D:\rodok penting\C#anjy2\C#anjy2\bin\Debug\net9.0\C#anjy2.runtimeconfig.json
+D:\rodok penting\C#anjy2\C#anjy2\bin\Debug\net9.0\C#anjy2.dll
+D:\rodok penting\C#anjy2\C#anjy2\bin\Debug\net9.0\C#anjy2.pdb
+D:\rodok penting\C#anjy2\C#anjy2\obj\Debug\net9.0\C#anjy2.GeneratedMSBuildEditorConfig.editorconfig
+D:\rodok penting\C#anjy2\C#anjy2\obj\Debug\net9.0\C#anjy2.AssemblyInfoInputs.cache
+D:\rodok penting\C#anjy2\C#anjy2\obj\Debug\net9.0\C#anjy2.AssemblyInfo.cs
+D:\rodok penting\C#anjy2\C#anjy2\obj\Debug\net9.0\C#anjy2.csproj.CoreCompileInputs.cache
+D:\rodok penting\C#anjy2\C#anjy2\obj\Debug\net9.0\C#anjy2.dll
+D:\rodok penting\C#anjy2\C#anjy2\obj\Debug\net9.0\refint\C#anjy2.dll
+D:\rodok penting\C#anjy2\C#anjy2\obj\Debug\net9.0\C#anjy2.pdb
+D:\rodok penting\C#anjy2\C#anjy2\obj\Debug\net9.0\C#anjy2.genruntimeconfig.cache
+D:\rodok penting\C#anjy2\C#anjy2\obj\Debug\net9.0\ref\C#anjy2.dll

@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="DB_SeszModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="buku">
+    <Key>
+      <PropertyRef Name="id_buku" />
+    </Key>
+    <Property Name="id_buku" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="judul_buku" Type="varchar" MaxLength="30" Nullable="false" />
+    <Property Name="pengarang" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="penerbit" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="tahun_terbit" Type="int" Nullable="false" />
+    <Property Name="stok" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="data_gambar">
+    <Key>
+      <PropertyRef Name="id_buku" />
+    </Key>
+    <Property Name="id_buku" Type="int" Nullable="false" />
+    <Property Name="gambar" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="peminjaman">
+    <Key>
+      <PropertyRef Name="id_peminjaman" />
+    </Key>
+    <Property Name="id_peminjaman" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_user" Type="int" />
+    <Property Name="tgl_pinjam" Type="date" />
+    <Property Name="tgl_kembali" Type="date" />
+    <Property Name="durasi_pinjam" Type="int" />
+    <Property Name="denda" Type="int" />
+  </EntityType>
+  <EntityType Name="peminjaman_buku">
+    <Key>
+      <PropertyRef Name="id_peminjaman_buku" />
+    </Key>
+    <Property Name="id_peminjaman_buku" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_peminjaman" Type="int" />
+    <Property Name="id_buku" Type="int" Nullable="false" />
+    <Property Name="jml_pinjam" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="pengembalian">
+    <Key>
+      <PropertyRef Name="id_pengembalian" />
+    </Key>
+    <Property Name="id_pengembalian" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_peminjaman" Type="int" Nullable="false" />
+    <Property Name="id_buku" Type="int" Nullable="false" />
+    <Property Name="tgl_kembali" Type="date" Nullable="false" />
+    <Property Name="denda" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="siswa">
+    <Key>
+      <PropertyRef Name="id_siswa" />
+    </Key>
+    <Property Name="id_siswa" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="id_user" Type="int" Nullable="false" />
+    <Property Name="nis" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="kelas" Type="nvarchar" MaxLength="12" Nullable="false" />
+    <Property Name="alamat" Type="nvarchar" MaxLength="20" Nullable="false" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="principal_id" Type="int" Nullable="false" />
+    <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="version" Type="int" />
+    <Property Name="definition" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="TB_User">
+    <Key>
+      <PropertyRef Name="id_user" />
+    </Key>
+    <Property Name="id_user" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="nama" Type="varchar" MaxLength="25" Nullable="false" />
+    <Property Name="role" Type="varchar" MaxLength="10" Nullable="false" />
+    <Property Name="email" Type="varchar" MaxLength="25" Nullable="false" />
+    <Property Name="no_telp" Type="varchar" MaxLength="15" Nullable="false" />
+    <Property Name="username" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="password" Type="varchar" MaxLength="20" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_data_gambar_buku">
+    <End Role="buku" Type="Self.buku" Multiplicity="1" />
+    <End Role="data_gambar" Type="Self.data_gambar" Multiplicity="0..1" />
+    <ReferentialConstraint>
+      <Principal Role="buku">
+        <PropertyRef Name="id_buku" />
+      </Principal>
+      <Dependent Role="data_gambar">
+        <PropertyRef Name="id_buku" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_peminjaman_buku_buku">
+    <End Role="buku" Type="Self.buku" Multiplicity="1" />
+    <End Role="peminjaman_buku" Type="Self.peminjaman_buku" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="buku">
+        <PropertyRef Name="id_buku" />
+      </Principal>
+      <Dependent Role="peminjaman_buku">
+        <PropertyRef Name="id_buku" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_peminjaman_buku_peminjaman">
+    <End Role="peminjaman" Type="Self.peminjaman" Multiplicity="0..1" />
+    <End Role="peminjaman_buku" Type="Self.peminjaman_buku" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="peminjaman">
+        <PropertyRef Name="id_peminjaman" />
+      </Principal>
+      <Dependent Role="peminjaman_buku">
+        <PropertyRef Name="id_peminjaman" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_peminjaman_TB_User">
+    <End Role="TB_User" Type="Self.TB_User" Multiplicity="0..1" />
+    <End Role="peminjaman" Type="Self.peminjaman" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_User">
+        <PropertyRef Name="id_user" />
+      </Principal>
+      <Dependent Role="peminjaman">
+        <PropertyRef Name="id_user" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_pengembalian_buku">
+    <End Role="buku" Type="Self.buku" Multiplicity="1" />
+    <End Role="pengembalian" Type="Self.pengembalian" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="buku">
+        <PropertyRef Name="id_buku" />
+      </Principal>
+      <Dependent Role="pengembalian">
+        <PropertyRef Name="id_buku" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_pengembalian_peminjaman">
+    <End Role="peminjaman" Type="Self.peminjaman" Multiplicity="1" />
+    <End Role="pengembalian" Type="Self.pengembalian" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="peminjaman">
+        <PropertyRef Name="id_peminjaman" />
+      </Principal>
+      <Dependent Role="pengembalian">
+        <PropertyRef Name="id_peminjaman" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_siswa_TB_User">
+    <End Role="TB_User" Type="Self.TB_User" Multiplicity="1" />
+    <End Role="siswa" Type="Self.siswa" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_User">
+        <PropertyRef Name="id_user" />
+      </Principal>
+      <Dependent Role="siswa">
+        <PropertyRef Name="id_user" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="DB_SeszModelStoreContainer">
+    <EntitySet Name="buku" EntityType="Self.buku" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="data_gambar" EntityType="Self.data_gambar" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="peminjaman" EntityType="Self.peminjaman" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="peminjaman_buku" EntityType="Self.peminjaman_buku" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="pengembalian" EntityType="Self.pengembalian" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="siswa" EntityType="Self.siswa" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TB_User" EntityType="Self.TB_User" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_data_gambar_buku" Association="Self.FK_data_gambar_buku">
+      <End Role="buku" EntitySet="buku" />
+      <End Role="data_gambar" EntitySet="data_gambar" />
+    </AssociationSet>
+    <AssociationSet Name="FK_peminjaman_buku_buku" Association="Self.FK_peminjaman_buku_buku">
+      <End Role="buku" EntitySet="buku" />
+      <End Role="peminjaman_buku" EntitySet="peminjaman_buku" />
+    </AssociationSet>
+    <AssociationSet Name="FK_peminjaman_buku_peminjaman" Association="Self.FK_peminjaman_buku_peminjaman">
+      <End Role="peminjaman" EntitySet="peminjaman" />
+      <End Role="peminjaman_buku" EntitySet="peminjaman_buku" />
+    </AssociationSet>
+    <AssociationSet Name="FK_peminjaman_TB_User" Association="Self.FK_peminjaman_TB_User">
+      <End Role="TB_User" EntitySet="TB_User" />
+      <End Role="peminjaman" EntitySet="peminjaman" />
+    </AssociationSet>
+    <AssociationSet Name="FK_pengembalian_buku" Association="Self.FK_pengembalian_buku">
+      <End Role="buku" EntitySet="buku" />
+      <End Role="pengembalian" EntitySet="pengembalian" />
+    </AssociationSet>
+    <AssociationSet Name="FK_pengembalian_peminjaman" Association="Self.FK_pengembalian_peminjaman">
+      <End Role="peminjaman" EntitySet="peminjaman" />
+      <End Role="pengembalian" EntitySet="pengembalian" />
+    </AssociationSet>
+    <AssociationSet Name="FK_siswa_TB_User" Association="Self.FK_siswa_TB_User">
+      <End Role="TB_User" EntitySet="TB_User" />
+      <End Role="siswa" EntitySet="siswa" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

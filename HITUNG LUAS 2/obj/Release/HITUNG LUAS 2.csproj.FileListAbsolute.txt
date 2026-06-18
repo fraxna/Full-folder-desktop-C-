@@ -1,0 +1,12 @@
+D:\rodok penting\HITUNG LUAS 2\bin\Release\HITUNG LUAS 2.exe.config
+D:\rodok penting\HITUNG LUAS 2\bin\Release\HITUNG LUAS 2.exe
+D:\rodok penting\HITUNG LUAS 2\bin\Release\HITUNG LUAS 2.pdb
+D:\rodok penting\HITUNG LUAS 2\obj\Release\HITUNG LUAS 2.csproj.AssemblyReference.cache
+D:\rodok penting\HITUNG LUAS 2\obj\Release\HITUNG_LUAS_2.Form1.resources
+D:\rodok penting\HITUNG LUAS 2\obj\Release\HITUNG_LUAS_2.Hitung_persegi_panjang.resources
+D:\rodok penting\HITUNG LUAS 2\obj\Release\HITUNG_LUAS_2.Hitung_luas_persegi.resources
+D:\rodok penting\HITUNG LUAS 2\obj\Release\HITUNG_LUAS_2.Properties.Resources.resources
+D:\rodok penting\HITUNG LUAS 2\obj\Release\HITUNG LUAS 2.csproj.GenerateResource.cache
+D:\rodok penting\HITUNG LUAS 2\obj\Release\HITUNG LUAS 2.csproj.CoreCompileInputs.cache
+D:\rodok penting\HITUNG LUAS 2\obj\Release\HITUNG LUAS 2.exe
+D:\rodok penting\HITUNG LUAS 2\obj\Release\HITUNG LUAS 2.pdb

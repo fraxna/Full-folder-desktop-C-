@@ -1,0 +1,8 @@
+D:\rodok penting\ekskulP6\ekskulP6\bin\Debug\ekskulP6.exe.config
+D:\rodok penting\ekskulP6\ekskulP6\bin\Debug\ekskulP6.exe
+D:\rodok penting\ekskulP6\ekskulP6\bin\Debug\ekskulP6.pdb
+D:\rodok penting\ekskulP6\ekskulP6\obj\Debug\ekskulP6.csproj.AssemblyReference.cache
+D:\rodok penting\ekskulP6\ekskulP6\obj\Debug\ekskulP6.csproj.CoreCompileInputs.cache
+D:\rodok penting\ekskulP6\ekskulP6\obj\Debug\ekskulP6.exe
+D:\rodok penting\ekskulP6\ekskulP6\obj\Debug\ekskulP6.pdb
+D:\rodok penting\ekskulP6\ekskulP6\obj\Debug\ekskulP6.exe.config

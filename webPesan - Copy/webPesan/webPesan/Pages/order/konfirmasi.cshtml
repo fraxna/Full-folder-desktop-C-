@@ -1,0 +1,43 @@
+﻿@page
+@model webPesan.Pages.order.konfirmasiModel
+@{
+}
+
+<form method="post" enctype="multipart/form-data">
+    <label>Bukti Foto</label>
+    <input type="file" id="fotoInput" name="foto" accept="image/*" />
+
+    <img id="previewImg" src="" style="display:none; width:200px; margin-top:10px;" />
+
+    <input type="hidden" id="pathFoto" name="PathFoto" />
+
+    <button type="submit" asp-page-handler="Konfir">Konfirmasi</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID Orderan</th>
+            <th>Status</th>
+            <th>Konfirmasi Langganan</th>
+            <th>Konfirmasi Kurir</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+</table>
+
+<script>
+    document.getElementById("fotoInput").addEventListener("change", function () {
+
+        const file = this.files[0];
+        const preview = document.getElementById("previewImg");
+        const hidden = document.getElementById("pathFoto");
+
+        if (file) {
+            preview.src = URL.createObjectURL(file);
+            preview.style.display = "block";
+
+            hidden.value = file.name;
+        }
+    });
+</script>

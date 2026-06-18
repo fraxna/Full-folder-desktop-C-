@@ -1,0 +1,15 @@
+D:\rodok penting\stealerV1\stealerV1\bin\Release\stealerV1.exe.config
+D:\rodok penting\stealerV1\stealerV1\bin\Release\stealerV1.exe
+D:\rodok penting\stealerV1\stealerV1\bin\Release\stealerV1.pdb
+D:\rodok penting\stealerV1\stealerV1\bin\Release\BouncyCastle.Crypto.dll
+D:\rodok penting\stealerV1\stealerV1\bin\Release\Newtonsoft.Json.dll
+D:\rodok penting\stealerV1\stealerV1\bin\Release\System.Data.SQLite.dll
+D:\rodok penting\stealerV1\stealerV1\bin\Release\BouncyCastle.Crypto.xml
+D:\rodok penting\stealerV1\stealerV1\bin\Release\Newtonsoft.Json.xml
+D:\rodok penting\stealerV1\stealerV1\bin\Release\System.Data.SQLite.xml
+D:\rodok penting\stealerV1\stealerV1\obj\Release\stealerV1.csproj.AssemblyReference.cache
+D:\rodok penting\stealerV1\stealerV1\obj\Release\stealerV1.csproj.CoreCompileInputs.cache
+D:\rodok penting\stealerV1\stealerV1\obj\Release\stealerV1.csproj.Up2Date
+D:\rodok penting\stealerV1\stealerV1\obj\Release\stealerV1.exe
+D:\rodok penting\stealerV1\stealerV1\obj\Release\stealerV1.pdb
+D:\rodok penting\stealerV1\stealerV1\obj\Release\stealerV1.exe.config

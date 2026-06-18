@@ -1,0 +1,10 @@
+D:\rodok penting\aplikasi jb\aplikasi jb\bin\Debug\aplikasi jb.exe.config
+D:\rodok penting\aplikasi jb\aplikasi jb\bin\Debug\aplikasi jb.exe
+D:\rodok penting\aplikasi jb\aplikasi jb\bin\Debug\aplikasi jb.pdb
+D:\rodok penting\aplikasi jb\aplikasi jb\obj\Debug\aplikasi jb.csproj.AssemblyReference.cache
+D:\rodok penting\aplikasi jb\aplikasi jb\obj\Debug\aplikasi_jb.Form1.resources
+D:\rodok penting\aplikasi jb\aplikasi jb\obj\Debug\aplikasi_jb.Properties.Resources.resources
+D:\rodok penting\aplikasi jb\aplikasi jb\obj\Debug\aplikasi jb.csproj.GenerateResource.cache
+D:\rodok penting\aplikasi jb\aplikasi jb\obj\Debug\aplikasi jb.csproj.CoreCompileInputs.cache
+D:\rodok penting\aplikasi jb\aplikasi jb\obj\Debug\aplikasi jb.exe
+D:\rodok penting\aplikasi jb\aplikasi jb\obj\Debug\aplikasi jb.pdb

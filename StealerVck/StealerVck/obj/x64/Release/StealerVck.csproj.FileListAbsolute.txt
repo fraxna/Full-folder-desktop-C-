@@ -1,0 +1,12 @@
+D:\rodok penting\StealerVck\StealerVck\bin\x64\Release\StealerVck.exe.config
+D:\rodok penting\StealerVck\StealerVck\bin\x64\Release\StealerVck.exe
+D:\rodok penting\StealerVck\StealerVck\bin\x64\Release\StealerVck.pdb
+D:\rodok penting\StealerVck\StealerVck\bin\x64\Release\BouncyCastle.Cryptography.xml
+D:\rodok penting\StealerVck\StealerVck\bin\x64\Release\Newtonsoft.Json.xml
+D:\rodok penting\StealerVck\StealerVck\obj\x64\Release\StealerVck.csproj.AssemblyReference.cache
+D:\rodok penting\StealerVck\StealerVck\obj\x64\Release\StealerVck.csproj.CoreCompileInputs.cache
+D:\rodok penting\StealerVck\StealerVck\obj\x64\Release\StealerVck.csproj.Fody.CopyLocal.cache
+D:\rodok penting\StealerVck\StealerVck\obj\x64\Release\StealerVck.csproj.Fody.RuntimeCopyLocal.cache
+D:\rodok penting\StealerVck\StealerVck\obj\x64\Release\StealerVck.csproj.Up2Date
+D:\rodok penting\StealerVck\StealerVck\obj\x64\Release\StealerVck.exe
+D:\rodok penting\StealerVck\StealerVck\obj\x64\Release\StealerVck.pdb

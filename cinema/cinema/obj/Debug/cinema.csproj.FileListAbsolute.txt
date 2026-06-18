@@ -1,0 +1,15 @@
+D:\rodok penting\cinema\cinema\bin\Debug\cinema.exe.config
+D:\rodok penting\cinema\cinema\bin\Debug\cinema.exe
+D:\rodok penting\cinema\cinema\bin\Debug\cinema.pdb
+D:\rodok penting\cinema\cinema\bin\Debug\EntityFramework.dll
+D:\rodok penting\cinema\cinema\bin\Debug\EntityFramework.xml
+D:\rodok penting\cinema\cinema\obj\Debug\cinema.csproj.AssemblyReference.cache
+D:\rodok penting\cinema\cinema\obj\Debug\cinema.Properties.Resources.resources
+D:\rodok penting\cinema\cinema\obj\Debug\cinema.csproj.GenerateResource.cache
+D:\rodok penting\cinema\cinema\obj\Debug\cinema.csproj.CoreCompileInputs.cache
+D:\rodok penting\cinema\cinema\obj\Debug\cinema.csproj.Up2Date
+D:\rodok penting\cinema\cinema\obj\Debug\cinema.exe
+D:\rodok penting\cinema\cinema\obj\Debug\cinema.pdb
+D:\rodok penting\cinema\cinema\obj\Debug\cinema.exe.config
+D:\rodok penting\cinema\cinema\obj\Debug\cinema.Form1.resources
+D:\rodok penting\cinema\cinema\obj\Debug\cinema.Form2.resources

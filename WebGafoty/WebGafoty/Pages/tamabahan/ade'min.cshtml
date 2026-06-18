@@ -1,0 +1,207 @@
+﻿@page
+@model WebGafoty.Pages.tamabahan.ade_minModel
+@{
+}
+
+<style>
+	body {
+		margin: 0;
+		font-family: cursive;
+	}
+
+	#center {
+		display: flex;
+		margin: 0;
+		height: 60vh;
+	}
+
+		#center > img {
+			width: 200px;
+			height: 200px;
+		}
+
+	h1:hover {
+		transform: scale(1.025);
+	}
+
+	.dkir {
+		display: block;
+		width: 50%;
+		align-content: center;
+		height: 60vh;
+		background-color: darkslategray;
+		border-radius
+	}
+
+		.dkir > form > label {
+			display: block;
+			margin: 0 5%;
+			color: white;
+		}
+
+		.dkir > form > input {
+			display: block;
+			margin: 0.5vh auto;
+			width: 70%;
+			height: 4.25vh;
+			border-radius: 5px;
+			border: none;
+		}
+
+	.i {
+		color: white;
+		font-size: 14px;
+		margin: 1.5vh 0;
+		display: block;
+	}
+
+	.dkir > form > button {
+		display: block;
+		margin: 2vh auto;
+		background-color: white;
+		font-family: cursive;
+		color: darkslategray;
+		font-weight: bolder;
+		border-radius: 5px;
+		border: none;
+		font-size: 12px;
+		width: 70%;
+		height: 4vh;
+	}
+
+		.dkir > form > button:hover {
+			transform: scale(1.05);
+			transition-duration: 0.5s;
+		}
+
+	.dkan {
+		display: block;
+		width: 50%;
+		align-content: center;
+		height: 60vh;
+		background-color: darkslategray;
+	}
+
+		.dkan > img {
+			margin: 1vh auto;
+			display: none;
+			width: 200px;
+			border-radius: 5px;
+			height: 200px;
+		}
+
+		.dkan > audio {
+			margin: 1vh auto;
+			display: none;
+		}
+
+	table {
+		width: 100%;
+		height: fit-content;
+	}
+
+	.x{
+		width: 200px;
+		height: 200px;
+	}
+
+	table{
+		border: 3px solid black;
+	}
+	tr{
+		border: 3px solid black;
+		border-collapse: collapse;
+	}
+	th{
+		text-align: center;
+		border: 3px solid black;
+		border-collapse: collapse;
+	}
+</style>
+
+<body>
+<div id="center">
+	<div class="dkir">
+			<form method="post" enctype="multipart/form-data">
+				<label>No. Absen</label>
+				<input type="number" name="absen" value="@edit.Absen_Edit" />
+				<label>Nama</label>
+				<input type="text" name="nama" value="@edit.Nama_Edit" />
+				<label>Judul Lagu</label>
+				<input type="text" name="judul" value="@edit.Judul_Edit" />
+				<label>File Foto pp!</label>
+				<input class="i" type="file" name="foto" accept="image/*" onchange="previewImage(event)" />
+				<label>File Lagunya!</label>
+				<input class="i" type="file" name="lagu" accept="audio/*" onchange="pAudio(event)" />
+				<button type="submit">Tambah</button>
+			</form>
+		</div>
+	<div class="dkan">
+		<img id="preview" />
+		<audio controls id="pAudio"></audio>
+	</div>
+</div>
+<table >
+		<thead>
+		<tr>
+			<th>ID Playlist</th>
+			<th>No. Absen</th>
+			<th>Nama</th>
+			<th>Judul</th>
+			<th>PP</th>
+			<th>Action</th>
+		</tr>
+	</thead>
+		<tbody>
+			@foreach(var item in Model.Siswas)
+			{
+				<tr>
+					<th>@item.ID_Playlist</th>
+					<th>@item.Absen</th>
+					<th>@item.Nama</th>
+					<th>@item.Judul</th>
+					<th>
+						<img class="x" src="data:image/jpeg;base64,@Convert.ToBase64String(item.Foto)" />
+					</th>
+					<th>
+						<button onclick="tes(@item.ID_Playlist)" asp-page-handler="Edit">edit</button>
+						<button>delete</button>
+					</th>
+				</tr>
+			}
+	</tbody>
+</table>
+
+<script>
+	function previewImage(event) {
+		const imgPreview = document.getElementById('preview');
+		const file = event.target.files[0];
+		if (file) {
+			imgPreview.style.display = "block";
+			const reader = new FileReader();
+			reader.onload = function(e) {
+				imgPreview.src = e.target.result;
+			};
+			reader.readAsDataURL(file);
+		}
+	}
+
+	function pAudio(event) {
+		const audPreview = document.getElementById('pAudio');
+		const file = event.target.files[0];
+		if (file) {
+			audPreview.style.display = "block";
+			const reader = new FileReader();
+			reader.onload = function(e) {
+				audPreview.src = e.target.result;
+			};
+			reader.readAsDataURL(file);
+		}
+	}
+
+	function tes(id){
+		alert(id);
+		@edit.IDPlaylist = id;
+		}
+</script>
+</body>

@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\rodok penting\\aplikasi jb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2494DF4F-3F8D-4F8E-8DBF-D18415C40CFF}|aplikasi jb\\aplikasi jb.csproj|d:\\rodok penting\\aplikasi jb\\aplikasi jb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2494DF4F-3F8D-4F8E-8DBF-D18415C40CFF}|aplikasi jb\\aplikasi jb.csproj|solutionrelative:aplikasi jb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2494DF4F-3F8D-4F8E-8DBF-D18415C40CFF}|aplikasi jb\\aplikasi jb.csproj|d:\\rodok penting\\aplikasi jb\\aplikasi jb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2494DF4F-3F8D-4F8E-8DBF-D18415C40CFF}|aplikasi jb\\aplikasi jb.csproj|solutionrelative:aplikasi jb\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\rodok penting\\aplikasi jb\\aplikasi jb\\Form1.cs",
+              "RelativeDocumentMoniker": "aplikasi jb\\Form1.cs",
+              "ToolTip": "D:\\rodok penting\\aplikasi jb\\aplikasi jb\\Form1.cs",
+              "RelativeToolTip": "aplikasi jb\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:11:41.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\aplikasi jb\\aplikasi jb\\Form1.cs",
+              "RelativeDocumentMoniker": "aplikasi jb\\Form1.cs",
+              "ToolTip": "D:\\rodok penting\\aplikasi jb\\aplikasi jb\\Form1.cs [Design]",
+              "RelativeToolTip": "aplikasi jb\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T23:59:24.567Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

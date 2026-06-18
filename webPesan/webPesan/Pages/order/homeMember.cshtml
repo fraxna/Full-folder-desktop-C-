@@ -1,0 +1,143 @@
+﻿@page
+@model webPesan.Pages.order.homeMemberModel
+@{
+}
+
+<head>
+	<link rel="stylesheet" href="~/css/home.css" />
+</head>
+
+
+@if (TempData["mm"] != null)
+{
+	<script>
+		alert('@TempData["mm"]');
+	</script>
+}
+
+
+<h3 id="DL"></h3>
+
+<div class="main" id="main">
+	<div class="pilih">
+		@foreach (var foto in Model.displayFotos)
+		{
+			<img class="displayFoto" src="@foto.fotoMenu" />
+		}
+		<form method="post">
+			<button type="submit" asp-page-handler="Back">Back</button>
+			<button type="submit" asp-page-handler="Next">Next</button>
+		</form>
+		<form method="post" class="pesan">
+			@foreach (var pilih in Model.pilihs)
+			{
+				<label>Nama Menu</label>
+				<input type="text" readonly value="@pilih.NamaMenu" name="namaPilih" />
+				<label>Qty</label>
+				<input type="number" onkeydown="return false;" required id="qty" min="1" onchange="pilih()" onload="pilih()" name="Qty"/>
+
+
+				<input type="hidden" id="total" name="total"/>
+				<input type="hidden" value="@pilih.priceMenu" id="price" />
+
+
+				<label>Price</label>
+				<input type="text" readonly id="priceD" />
+
+				<input type="hidden" value="@pilih.MenuID" name="ID_Menu" />
+				<button type="submit" asp-page-handler="Add">Tambah Kekeranjang</button>
+			}
+		</form>
+	</div>
+
+	<div class="orderan">
+		<table>
+			<thead>
+				<tr>
+					<th>Menu</th>
+					<th>Qty</th>
+					<th>Price</th>
+					<th>Total</th>
+					<th>Action</th>
+				</tr>
+			</thead>
+			<tbody>
+				@foreach (var keranjang in Model.keranjangs)
+				{
+					<tr>
+						<th>@keranjang.Menu</th>
+						<th>@keranjang.Qty</th>
+						<th>@($"Rp {keranjang.Price:N0}")</th>
+						<th>@($"Rp {keranjang.Total:N0}")</th>
+						<th>
+								<input type="hidden" id="ID_DELETE" value="@keranjang.ID" />
+								<input type="hidden" id="PRICE_DELETE" value="@keranjang.Price" />
+								<input type="hidden" id="OH_DELETE" value="@keranjang.Total" />
+								<input type="hidden" id="ODR_DELETE" value="@keranjang.OrderID" />
+							<button onclick="Hapus()" class="bPilih">Hapus</button>
+						</th>
+					</tr>
+				}
+			</tbody>
+		</table>
+	</div>
+	<div class="bpesan">
+		<h3></h3>
+		<form method="post">
+			<button type="submit" class="btPesan" asp-page-handler="Pesan">Pesan</button>
+			<button type="submit" class="btPesan" asp-page-handler="Cancel">Cancel</button>
+		</form>
+	</div>
+
+
+	<div id="delete">
+		<div class="popup-box">
+			<h3>Apakah Anda yakin ingin menghapus menu ini?</h3>
+			<form method="post">
+				<input type="hidden" id="ID_DELETE_REAL" name="ID_DELETE_REAL" />
+				<input type="hidden" id="PRICE_DELETE_REAL" name="PRICE_DELETE_REAL" />
+				<input type="hidden" id="OH_DELETE_REAL" name="OH_DELETE_REAL" />
+				<input type="hidden" id="ODR_DELETE_REAL" name="ODR_DELETE_REAL" />
+				<button type="submit" class="yes" asp-page-handler="Delete">Delete</button>
+				<button type="button" class="no" onclick="ck()">Batal</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+<script>
+	function Hapus(){
+		document.getElementById("delete").style.display = "flex";
+		let id = document.getElementById("ID_DELETE").value;
+		let price = document.getElementById("PRICE_DELETE").value;
+		let OH = document.getElementById("OH_DELETE").value;
+		let ODR = document.getElementById("ODR_DELETE").value;
+
+		document.getElementById("ID_DELETE_REAL").value = id;
+		document.getElementById("PRICE_DELETE_REAL").value = price;
+		document.getElementById("OH_DELETE_REAL").value = OH;
+		document.getElementById("ODR_DELETE_REAL").value = ODR;
+	}
+
+	function Alamat()
+	{
+		document.getElementById("Alamat").style.display = "flex"
+	}
+
+	function pilih(){
+		let qty = document.getElementById("qty").value;
+		let price = document.getElementById("price").value;
+
+		let total = qty * price;
+
+		document.getElementById("total").value = total;
+		document.getElementById("priceD").value = total.toLocaleString("id-ID", {style: "currency",currency: "IDR"});
+	}
+
+	function ck(){
+		document.getElementById("delete").style.display = "none";
+	}
+	function cl(){
+		document.getElementById("Alamat").style.display = "none";
+	}
+</script>

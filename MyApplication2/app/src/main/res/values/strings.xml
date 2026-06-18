@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Cak Trubus Restaurant</string>
+
+    <string name="font_normal">Teks Normal (Default)</string>
+
+    <string name="font_big_bold">TEKS GEDE BANGET</string>
+</resources>

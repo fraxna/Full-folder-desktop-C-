@@ -1,0 +1,426 @@
+﻿@page
+@model webPesan.Pages.order.homeMemberModel
+@{
+}
+
+<style>
+	.main{
+		background-color: darkslategrey;
+		padding-bottom: 5vh;
+		border-radius: 10px;
+	}
+	.nama{
+		font-family: cursive;
+		font-weight: bolder;
+		text-transform: capitalize;
+	}
+
+
+	.pilih{
+		padding: 20px;
+		background-color: darkcyan;
+		display: flex;
+		border-radius: 10px;
+		justify-content: space-between;
+	}
+
+
+	.bgTb1{
+		border: solid white 2px;
+		border-radius: 10px
+	}
+		.bgTb1 table {
+			width: 320px;
+			border-collapse: collapse;
+			border-radius: 10px;
+			overflow: hidden;
+			border: 3px solid white;
+		}
+
+		.bgTb1 thead tr {
+			border: 3px solid white;
+		}
+
+		.bgTb1 thead th {
+			padding: 12px;
+			color: white;
+			font-family: cursive;
+			font-size: 16px;
+			border: none;
+		}
+
+		.bgTb1 tbody tr {
+			border-bottom: 3px solid white;
+		}
+
+			.bgTb1 tbody tr:last-child {
+				border-bottom: none;
+			}
+
+		.bgTb1 tbody th {
+			padding: 10px;
+			color: white;
+			font-family: cursive;
+			text-align: center;
+		}
+
+		.bgTb1 tbody tr:hover {
+			background: rgba(0,0,0,0.2);
+			transition: 0.25s;
+		}
+
+
+	.bPilih{
+		border-radius: 5px;
+		border: none;
+		background-color: white;
+		color: darkcyan;
+		font-size: 14px;
+		font-weight: bolder;
+		font-family: cursive;
+	}
+	.bPilih:hover{
+		transform: scale(1.2);
+		transition-duration: 0.5s;
+	}
+
+
+	.pesan{
+		justify-self: center;
+		align-self: center;
+		font-family: cursive;
+		text-transform: capitalize;
+		margin-right: 10%;
+	}
+	.pesan>label{
+		display: block;
+		margin-left: 5%;
+		font-size: 16px;
+		font-weight: bolder;
+		color: white;
+	}
+	.pesan>input{
+		display: block;
+		margin: 1vh auto;
+		width: 160%;
+		height: 5vh;
+		border: none;
+		border-radius: 5px;
+		font-family: cursive;
+		font-size: 16px;
+	}
+	.pesan>input:hover{
+		transform: scale(1.05);
+		transition-duration: 0.5s;
+	}
+
+
+	.pesan>button{
+		display: block;
+		margin: 2vh auto;
+		width: 160%;
+		height: 6vh;
+		background-color: white;
+		color: darkcyan;
+		font-size: 18px;
+		font-family: cursive;
+		font-weight: bolder;
+		border-radius: 5px;
+		border: none;
+	}
+	.pesan>button:hover{
+		transform: scale(1.075);
+		transition-duration: 0.5s;
+	}
+
+
+	.displayFoto{
+		width: 280px;
+		justify-self: center;
+		align-self: center;
+		background-color: white;
+		border: 20px solid white;
+		border-radius: 5px;
+		height: 280px;
+		margin-right: 4%;
+	}
+	.displayFoto:hover{
+		transform: scale(1.175);
+		transition-duration: 0.5s;
+	}
+
+
+	.orderan {
+		border: solid white 2px;
+		border-radius: 10px;
+		width: 80%;
+		margin: 5vh auto;
+	}
+
+		.orderan table {
+			width: 100%;
+			border-collapse: collapse;
+			border-radius: 10px;
+			overflow: hidden;
+			border: 3px solid white;
+		}
+
+		.orderan thead tr {
+			border: 3px solid white;
+		}
+
+		.orderan thead th {
+			padding: 12px;
+			color: white;
+			font-family: cursive;
+			text-align: center;
+			font-size: 16px;
+			border: none;
+		}
+
+		.orderan tbody tr {
+			border-bottom: 3px solid white;
+		}
+
+			.orderan tbody tr:last-child {
+				border-bottom: none;
+			}
+
+		.orderan tbody th,
+		.orderan tbody td {
+			padding: 10px;
+			color: white;
+			font-family: cursive;
+			text-align: center;
+		}
+
+		.orderan tbody tr:hover {
+			background: rgba(0,0,0,0.2);
+			transition: 0.25s;
+		}
+
+
+
+	#delete {
+		display: none;
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background: rgba(0, 0, 0, 0.6);
+		justify-content: center;
+		align-items: center;
+		z-index: 999;
+		animation: fadeIn .3s;
+	}
+
+		#delete .popup-box {
+			background: white;
+			width: 350px;
+			padding: 25px;
+			border-radius: 12px;
+			text-align: center;
+			font-family: cursive;
+			animation: popup .2s ease;
+		}
+
+		#delete button {
+			margin: 10px;
+			padding: 10px 20px;
+			border: none;
+			border-radius: 8px;
+			font-size: 18px;
+			cursor: pointer;
+		}
+
+		#delete .yes {
+			background-color: darkcyan;
+			color: white;
+		}
+
+		#delete .no {
+			background-color: #ccc;
+			color: black;
+		}
+
+	.bpesan{
+		text-align: center;
+	}
+	.btPesan{
+		background-color: darkcyan;
+		color: white;
+		font-family: cursive;
+		font-size: 18px;
+		font-weight: bolder;
+		height: 8vh;
+		width: 80%;
+		border: none;
+		border-radius: 5px;
+		margin-top: 4vh;
+	}
+	.btPesan:hover{
+		transform: scale(1.2);
+		transition-duration: 0.5s;
+	}
+</style>
+
+
+@if (TempData["mm"] != null)
+{
+	<script>
+		alert('@TempData["mm"]');
+	</script>
+}
+
+
+@foreach (var nama in Model.users)
+{
+	<h3 class="nama">Welcome, @nama.Name</h3>
+}
+<div class="main" id="main">
+	<div class="pilih">
+		<div class="bgTb1">
+			<table>
+				<thead>
+					<tr>
+						<th>Nama</th>
+						<th>Price</th>
+						<th>Action</th>
+					</tr>
+				</thead>
+				<tbody>
+					@foreach (var menu in Model.displayMenus)
+					{
+						<tr>
+							<th>@menu.NamaMenu</th>
+							<th>@($"Rp {menu.priceMenu:N0}")</th>
+							<th>
+								<form method="post">
+									<input type="hidden" value="@menu.MenuID" name="IDPilih" />
+									<button class="bPilih" type="submit" asp-page-handler="Pilih">Pilih</button>
+								</form>
+							</th>
+						</tr>
+					}
+				</tbody>
+			</table>
+		</div>
+		<form method="post" class="pesan">
+			@foreach (var pilih in Model.pilihs)
+			{
+				<label>Nama Menu</label>
+				<input type="text" readonly value="@pilih.NamaMenu" name="namaPilih" />
+				<label>Qty</label>
+				<input type="number" onkeydown="return false;" required id="qty" min="1" onchange="pilih()" onload="pilih()" name="Qty"/>
+
+
+				<input type="hidden" id="total" name="total"/>
+				<input type="hidden" value="@pilih.priceMenu" id="price" />
+
+
+				<label>Price</label>
+				<input type="text" readonly id="priceD" />
+
+				<input type="hidden" value="@pilih.MenuID" name="ID_Menu" />
+				<button type="submit" asp-page-handler="Add">Tambah Kekeranjang</button>
+			}
+		</form>
+		@foreach(var foto in Model.displayFotos)
+		{
+			<img class="displayFoto" src="@foto.fotoMenu" />
+		}
+	</div>
+
+
+	<h4 id="tl"></h4>
+
+	@if (TempData["tl"] != null)
+	{
+		<script>
+			let tl = document.getElementById("tl");
+			tl.innerText = '@TempData["tl"]';
+		</script>
+	}
+
+	<div class="orderan">
+
+		<table>
+			<thead>
+				<tr>
+					<th>Menu</th>
+					<th>Qty</th>
+					<th>Price</th>
+					<th>Total</th>
+					<th>Action</th>
+				</tr>
+			</thead>
+			<tbody>
+				@foreach (var keranjang in Model.keranjangs)
+				{
+					<tr>
+						<th>@keranjang.Menu</th>
+						<th>@keranjang.Qty</th>
+						<th>@($"Rp {keranjang.Price:N0}")</th>
+						<th>@($"Rp {keranjang.Total:N0}")</th>
+						<th>
+								<input type="hidden" id="ID_DELETE" value="@keranjang.ID" />
+								<input type="hidden" id="PRICE_DELETE" value="@keranjang.Price" />
+								<input type="hidden" id="OH_DELETE" value="@keranjang.Total" />
+								<input type="hidden" id="ODR_DELETE" value="@keranjang.OrderID" />
+							<button onclick="Hapus()" class="bPilih">Hapus</button>
+						</th>
+					</tr>
+				}
+			</tbody>
+		</table>
+	</div>
+	<form method="post" class="bpesan">
+		<button type="submit" class="btPesan" asp-page-handler="Pesan">Pesan</button>
+		<button type="submit" class="btPesan" asp-page-handler="Cancel">Cancel</button>
+	</form>
+
+
+	<div id="delete">
+		<div class="popup-box">
+			<h3>Apakah Anda yakin ingin menghapus menu ini?</h3>
+			<form method="post">
+				<input type="hidden" id="ID_DELETE_REAL" name="ID_DELETE_REAL" />
+				<input type="hidden" id="PRICE_DELETE_REAL" name="PRICE_DELETE_REAL" />
+				<input type="hidden" id="OH_DELETE_REAL" name="OH_DELETE_REAL" />
+				<input type="hidden" id="ODR_DELETE_REAL" name="ODR_DELETE_REAL" />
+				<button type="submit" class="yes" asp-page-handler="Delete">Delete</button>
+				<button type="button" class="no" onclick="ck()">Batal</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+<script>
+	function Hapus(){
+		document.getElementById("delete").style.display = "flex";
+		let id = document.getElementById("ID_DELETE").value;
+		let price = document.getElementById("PRICE_DELETE").value;
+		let OH = document.getElementById("OH_DELETE").value;
+		let ODR = document.getElementById("ODR_DELETE").value;
+
+		document.getElementById("ID_DELETE_REAL").value = id;
+		document.getElementById("PRICE_DELETE_REAL").value = price;
+		document.getElementById("OH_DELETE_REAL").value = OH;
+		document.getElementById("ODR_DELETE_REAL").value = ODR;
+	}
+
+	function pilih(){
+		let qty = document.getElementById("qty").value;
+		let price = document.getElementById("price").value;
+
+		let total = qty * price;
+
+		document.getElementById("total").value = total;
+		document.getElementById("priceD").value = total.toLocaleString("id-ID", {style: "currency",currency: "IDR"});
+	}
+
+	function ck(){
+		document.getElementById("delete").style.display = "none";
+	}
+</script>

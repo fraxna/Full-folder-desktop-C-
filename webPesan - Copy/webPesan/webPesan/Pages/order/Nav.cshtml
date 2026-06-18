@@ -1,0 +1,320 @@
+﻿@page
+@model webPesan.Pages.order.NavModel
+@{
+	Layout = null;
+}
+
+<style>
+	.main{
+		justify-self: center;
+		margin-top: 5vh;
+		display: flex;
+		width: 90%;
+		background-color: aquamarine;
+		border-radius: 10px;
+	}
+	.sidebar{
+		display: block;
+		background-color: darkcyan;
+		width: 20%;
+		border-radius: 10px;
+		height: 90vh;
+	}
+	.logo{
+		padding-top: 5vh;
+		text-align: center;
+		font-family: cursive;
+	}
+	.logo>img{
+		width: 30%;
+		height: 20%;
+	}
+	.buton{
+		margin-top: 8vh;
+		display: block;
+	}
+	.buton>button{
+		display: block;
+		margin: 8vh auto;
+		width: 100%;
+		height: 5vh;
+		background-color: transparent;
+		color: white;
+		border: none;
+		font-family: cursive;
+		font-weight: bolder;
+		font-size: 22px;
+	}
+	.buton>button:hover{
+		transition: 0.5s;
+		background-color: whitesmoke;
+		height: 7vh;
+		width: 100%;
+		color: darkcyan;
+	}
+	.content{
+		width: 80%;
+		height: 90vh;
+	}
+
+	.order {
+		display: none;
+	}
+	.atas{
+		display: flex;
+	}
+	.atas>img{
+		width: 100px;
+		height: 70px;
+	}
+	.atas>table{
+		margin-left: 4%;
+	}
+
+	.pilihb{
+		margin-left: 4%;
+	}
+
+	.pilihb> form > input {
+		display: block;
+		margin: 0.5vh auto;
+		width: 80%;
+		height: 3vh;
+		border-radius: 5px;
+		border: none;
+	}
+
+	.pilihb> form > button {
+		display: block;
+		margin: 5vh auto;
+		font-size: larger;
+		font-family: cursive;
+		font-weight: bolder;
+		color: white;
+		background-color: darkcyan;
+		border: none;
+		border-radius: 10px;
+		width: 80%;
+		height: 5vh;
+	}
+	.bawah>table, .bawah{
+		width: 100%;
+	}
+
+
+	#delete {
+		display: none;
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background: rgba(0, 0, 0, 0.6);
+		justify-content: center;
+		align-items: center;
+		z-index: 999;
+		animation: fadeIn .3s;
+	}
+		#delete .popup-box {
+			background: white;
+			width: 350px;
+			padding: 25px;
+			border-radius: 12px;
+			text-align: center;
+			font-family: cursive;
+			animation: popup .2s ease;
+		}
+		#delete button {
+			margin: 10px;
+			padding: 10px 20px;
+			border: none;
+			border-radius: 8px;
+			font-size: 18px;
+			cursor: pointer;
+		}
+
+		#delete .yes {
+			background-color: darkcyan;
+			color: white;
+		}
+
+		#delete .no {
+			background-color: #ccc;
+			color: black;
+		}
+		table{
+			border: solid black;
+			border-collapse: collapse;
+		}
+		tr{
+			border: solid black;
+		}
+		th{
+			border: solid black;
+		}
+	}
+</style>
+
+<div class="main">
+
+	<div class="sidebar">
+		<div class="logo">
+			<img src="/images/grto.png" alt="logo" />
+			<h3 id="wc"></h3>
+		</div>
+		<form method="post" class="buton">
+			<button onclick="or()">Order</button>
+			<button>Change Password</button>
+			<button onclick="logout()" asp-page-handler="Logout">Log-Out</button>
+		</form>
+	</div>
+
+
+	<div class="content">
+
+		<div id="delete">
+			<div class="popup-box">
+				<h3>Apakah Anda yakin ingin menghapus menu ini?</h3>
+				<form method="post">
+					<input type="hidden" id="ID_DELETE_REAL" name="ID_DELETE_REAL" />
+					<button type="submit" class="yes" asp-page-handler="Delete">Delete</button>
+					<button type="button" class="no" onclick="ck()">Batal</button>
+				</form>
+			</div>
+		</div>
+
+
+
+		<div id="order">
+
+
+			<div class="atas">
+				<table>
+					<thead>
+						<tr>
+							<th>Nama</th>
+							<th>Price</th>
+							<th>Action</th>
+						</tr>
+					</thead>
+					<tbody>
+						@foreach (var menu in Model.menus)
+						{
+							<tr>
+								<th>@menu.Nama</th>
+								<th>@menu.Price</th>
+								<th>
+									<form method="post">
+										<input type="hidden" name="ID_Dipilih" value="@menu.ID_Menu" />
+										<button asp-page-handler="Pilih">Pilih</button>
+									</form>
+								</th>
+							</tr>
+						}
+					</tbody>
+				</table>
+
+
+				<div class="pilihb">
+					<form method="post">
+						@foreach (var pilih in Model.pilihMenus)
+						{
+							<label>ID Menu</label>
+							<input type="text" readonly value="@pilih.MenuIDPilih" name="ID_Menu" />
+							<label>Nama Menu</label>
+							<input type="text" readonly value="@pilih.NamaPilih" name="namaPiliH" />
+							<label>Qty</label>
+							<input type="number" min="1" id="Qty" onchange="cekharga()" name="Qty" />
+							<label>Price</label>
+							<input type="text" readonly id="price" />
+							<input id="sTT" type="text" readonly />
+							<input type="hidden" name="total" id="itot" />
+							<input type="hidden" value="@pilih.PricePilih" id="harga" />
+							<button asp-page-handler="Insert">Insert</button>
+						}
+					</form>
+				</div>
+			</div>
+			
+
+			<div class="bawah">
+				<table>
+					<thead>
+						<tr>
+							<th>Menu</th>
+							<th>Qty</th>
+							<th>Price</th>
+							<th>Total</th>
+						</tr>
+					</thead>
+					<tbody>
+						@foreach (var show in Model.showPilihs)
+						{
+							<tr>
+								<th>@show.NamaMenu_Pilih</th>
+								<th>@show.Qty_Pilih</th>
+								<th>@show.Price_Pilih</th>
+								<th>@show.Total_Pilih</th>
+								<th>
+									<button type="button" onclick="dl('@show.ID_Detail_Pilih')">DELETE</button>
+								</th>
+							</tr>
+						}
+					</tbody>
+				</table>
+			</div>
+			<form method="post">
+				<button asp-page-handler="Pesan">Pesan</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+@if (TempData["mm"] != null)
+{
+	<script>
+		alert('@TempData["mm"]');
+	</script>
+}
+
+<script>
+
+	if(document.getElementById("Qty").value == null){
+		document.getElementById("Qty").value = 1;
+	}
+
+	let wc = document.getElementById("wc");
+	wc.innerText = @Model.namaMem;
+
+	function cekharga(){
+			if(document.getElementById("Qty").value == null){
+		document.getElementById("Qty").value = 1;
+	}
+		let Qty = document.getElementById("Qty").value;
+		let harga = document.getElementById("harga").value;
+
+			let total = harga * Qty
+
+			let totalTampil = total.toLocaleString("id-ID", {
+						style: "currency",
+						currency: "IDR"
+						});;
+
+		document.getElementById("price").value = totalTampil;
+		document.getElementById("itot").value = total;
+	}
+
+	function dl(iddl) {
+		document.getElementById("delete").style.display = "flex";
+		document.getElementById("ID_DELETE_REAL").value = iddl;
+		alert(iddl)
+	}
+
+	function ck() {
+		document.getElementById("delete").style.display = "none";
+	}
+
+	function or(){
+		document.getElementById("order").style.display = "block";
+	}
+</script>

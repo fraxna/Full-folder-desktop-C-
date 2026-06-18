@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\rodok penting\\Resto Part 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|d:\\rodok penting\\resto part 2\\resto part 2\\ucmenagemember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\ucmenagemember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|D:\\rodok penting\\Resto Part 2\\resto part 2\\ucmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\ucmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|D:\\rodok penting\\Resto Part 2\\resto part 2\\ucmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\ucmanageemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|D:\\rodok penting\\Resto Part 2\\resto part 2\\ucmanagemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\ucmanagemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|D:\\rodok penting\\Resto Part 2\\resto part 2\\ucmenagemember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\ucmenagemember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|D:\\rodok penting\\Resto Part 2\\resto part 2\\ucmanagemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\ucmanagemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|D:\\rodok penting\\Resto Part 2\\resto part 2\\form admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\form admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|D:\\rodok penting\\Resto Part 2\\resto part 2\\form admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\form admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|D:\\rodok penting\\Resto Part 2\\resto part 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|D:\\rodok penting\\Resto Part 2\\resto part 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|D:\\rodok penting\\Resto Part 2\\resto part 2\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA2C0909-0D2C-4D60-84BC-71E5C8A5418E}|Resto Part 2\\Resto Part 2.csproj|solutionrelative:resto part 2\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ucManageEmployee.cs",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucManageEmployee.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\ucManageEmployee.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucManageEmployee.cs",
+              "RelativeToolTip": "Resto Part 2\\ucManageEmployee.cs",
+              "ViewState": "AgIAANcAAAAAAAAAAAASwPEAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:03:40.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ucManageEmployee.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucManageEmployee.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\ucManageEmployee.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucManageEmployee.cs [Design]",
+              "RelativeToolTip": "Resto Part 2\\ucManageEmployee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T08:03:37.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ucMenageMember.cs",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucMenageMember.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\ucMenageMember.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucMenageMember.cs",
+              "RelativeToolTip": "Resto Part 2\\ucMenageMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T01:07:59.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ucMenageMember.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucMenageMember.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\ucMenageMember.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucMenageMember.cs [Design]",
+              "RelativeToolTip": "Resto Part 2\\ucMenageMember.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:28:08.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ucManageMenu.cs",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucManageMenu.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\ucManageMenu.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucManageMenu.cs",
+              "RelativeToolTip": "Resto Part 2\\ucManageMenu.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAkwLQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:27:44.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ucManageMenu.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucManageMenu.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\ucManageMenu.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\ucManageMenu.cs [Design]",
+              "RelativeToolTip": "Resto Part 2\\ucManageMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:05:22.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form Admin.cs",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\Form Admin.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\Form Admin.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\Form Admin.cs",
+              "RelativeToolTip": "Resto Part 2\\Form Admin.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAswDgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:11:58.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form Admin.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\Form Admin.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\Form Admin.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\Form Admin.cs [Design]",
+              "RelativeToolTip": "Resto Part 2\\Form Admin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T11:07:29.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Koneksi.cs",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\Koneksi.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\Koneksi.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\Koneksi.cs",
+              "RelativeToolTip": "Resto Part 2\\Koneksi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:57:36.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\Form1.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\Form1.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\Form1.cs",
+              "RelativeToolTip": "Resto Part 2\\Form1.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwDsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:45:27.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\Form1.cs",
+              "RelativeDocumentMoniker": "Resto Part 2\\Form1.cs",
+              "ToolTip": "D:\\rodok penting\\Resto Part 2\\Resto Part 2\\Form1.cs [Design]",
+              "RelativeToolTip": "Resto Part 2\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T07:27:22.294Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

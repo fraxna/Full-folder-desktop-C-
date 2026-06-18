@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\rodok penting\\Web Pesan Simple\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|d:\\rodok penting\\web pesan simple\\web pesan simple\\pages\\pesan\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|solutionrelative:web pesan simple\\pages\\pesan\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|d:\\rodok penting\\web pesan simple\\web pesan simple\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|solutionrelative:web pesan simple\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|d:\\rodok penting\\web pesan simple\\web pesan simple\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|solutionrelative:web pesan simple\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|d:\\rodok penting\\web pesan simple\\web pesan simple\\pages\\pesan\\pesan.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|solutionrelative:web pesan simple\\pages\\pesan\\pesan.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|d:\\rodok penting\\web pesan simple\\web pesan simple\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|solutionrelative:web pesan simple\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|d:\\rodok penting\\web pesan simple\\web pesan simple\\pages\\pesan\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|solutionrelative:web pesan simple\\pages\\pesan\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|d:\\rodok penting\\web pesan simple\\web pesan simple\\pages\\pesan\\pesan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{38B886F2-611E-410D-A1B1-8C7E02BD05B3}|Web Pesan Simple\\Web Pesan Simple.csproj|solutionrelative:web pesan simple\\pages\\pesan\\pesan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Web Pesan Simple\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Web Pesan Simple\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T01:01:16.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pesan.cshtml.cs",
+              "DocumentMoniker": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Pesan\\Pesan.cshtml.cs",
+              "RelativeDocumentMoniker": "Web Pesan Simple\\Pages\\Pesan\\Pesan.cshtml.cs",
+              "ToolTip": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Pesan\\Pesan.cshtml.cs",
+              "RelativeToolTip": "Web Pesan Simple\\Pages\\Pesan\\Pesan.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:59:35.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pesan.cshtml",
+              "DocumentMoniker": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Pesan\\Pesan.cshtml",
+              "RelativeDocumentMoniker": "Web Pesan Simple\\Pages\\Pesan\\Pesan.cshtml",
+              "ToolTip": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Pesan\\Pesan.cshtml",
+              "RelativeToolTip": "Web Pesan Simple\\Pages\\Pesan\\Pesan.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T09:56:39.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web Pesan Simple\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Web Pesan Simple\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-09T00:45:34.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Koneksi.cs",
+              "DocumentMoniker": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Koneksi.cs",
+              "RelativeDocumentMoniker": "Web Pesan Simple\\Koneksi.cs",
+              "ToolTip": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Koneksi.cs",
+              "RelativeToolTip": "Web Pesan Simple\\Koneksi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T00:02:51.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Pesan\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Web Pesan Simple\\Pages\\Pesan\\Login.cshtml.cs",
+              "ToolTip": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Pesan\\Login.cshtml.cs",
+              "RelativeToolTip": "Web Pesan Simple\\Pages\\Pesan\\Login.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T23:59:08.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Pesan\\Login.cshtml",
+              "RelativeDocumentMoniker": "Web Pesan Simple\\Pages\\Pesan\\Login.cshtml",
+              "ToolTip": "D:\\rodok penting\\Web Pesan Simple\\Web Pesan Simple\\Pages\\Pesan\\Login.cshtml",
+              "RelativeToolTip": "Web Pesan Simple\\Pages\\Pesan\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-08T23:49:59.15Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

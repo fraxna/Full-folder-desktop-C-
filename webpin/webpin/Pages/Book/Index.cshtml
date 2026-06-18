@@ -1,0 +1,41 @@
+﻿@page
+@model webpin.Pages.Book.IndexModel
+@{
+	ViewData["Title"] = "Books";
+}
+
+<h1>List Buku</h1>
+<br />
+<a class="btn btn-success align-self-end">Tambah Buku</a>
+<table class="table table-responsive table-striped table-hover align-middle">
+	<thead>
+		<tr class="text-center">
+			<th>@Html.DisplayNameFor(Model => Model.Books[0].BookId)</th>
+			<th>@Html.DisplayNameFor(Model => Model.Books[0].JudulBuku)</th>
+			<th>@Html.DisplayNameFor(Model => Model.Books[0].Penulis)</th>
+			<th>@Html.DisplayNameFor(Model => Model.Books[0].Penerbit)</th>
+			<th>@Html.DisplayNameFor(Model => Model.Books[0].Sinopsis)</th>
+			<th>@Html.DisplayNameFor(Model => Model.Books[0].Tahun)</th>
+			<th>@Html.DisplayNameFor(Model => Model.Books[0].Stok)</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach(var book in Model.Books)
+		{
+			<tr class="text-center">
+				<td>@Html.DisplayFor(Model => book.BookId)</td>
+				<td>@Html.DisplayFor(Model => book.JudulBuku)</td>
+				<td>@Html.DisplayFor(Model => book.Penulis)</td>
+				<td>@Html.DisplayFor(Model => book.Penerbit)</td>
+				<td>@Html.DisplayFor(Model => book.Sinopsis)</td>
+				<td>@Html.DisplayFor(Model => book.Tahun)</td>
+				<td>@Html.DisplayFor(Model => book.Stok)</td>
+				<td>
+					<a class="btn btn-primary">Edit</a>
+					<a class="btn btn-success">Detail</a>
+					<a class="btn btn-danger">Delete</a>
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>

@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A2755B20-0F09-4201-A695-376B488FCF80}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Resto</RootNamespace>
+    <AssemblyName>Resto</AssemblyName>
+    <TargetFrameworkVersion>v4.8.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="dgT.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm Cashire Ut.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm Cashire Ut.Designer.cs">
+      <DependentUpon>Frm Cashire Ut.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAdmin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAdmin.Designer.cs">
+      <DependentUpon>FrmAdmin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmAdminNav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmAdminNav.Designer.cs">
+      <DependentUpon>FrmAdminNav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmCashire.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmCashire.Designer.cs">
+      <DependentUpon>FrmCashire.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmCashireNav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmCashireNav.Designer.cs">
+      <DependentUpon>FrmCashireNav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmChangePass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmChangePass.Designer.cs">
+      <DependentUpon>FrmChangePass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmChef.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmChef.Designer.cs">
+      <DependentUpon>FrmChef.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmChefNav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmChefNav.Designer.cs">
+      <DependentUpon>FrmChefNav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmManageMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmManageMenu.Designer.cs">
+      <DependentUpon>FrmManageMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMember.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMember.Designer.cs">
+      <DependentUpon>FrmMember.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMemberNav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMemberNav.Designer.cs">
+      <DependentUpon>FrmMemberNav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmMenageEmployee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmMenageEmployee.Designer.cs">
+      <DependentUpon>FrmMenageEmployee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmOrder.Designer.cs">
+      <DependentUpon>FrmOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmPembeli.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmPembeli.Designer.cs">
+      <DependentUpon>FrmPembeli.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmViewOrder.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FrmViewOrder.Designer.cs">
+      <DependentUpon>FrmViewOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="koneksi.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ucChangePass.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucChangePass.Designer.cs">
+      <DependentUpon>ucChangePass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucManageEmployee.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucManageEmployee.Designer.cs">
+      <DependentUpon>ucManageEmployee.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucMax.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucMax.Designer.cs">
+      <DependentUpon>ucMax.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucMenageMember.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucMenageMember.Designer.cs">
+      <DependentUpon>ucMenageMember.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucMenageMenu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucMenageMenu.Designer.cs">
+      <DependentUpon>ucMenageMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucOrder.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucOrder.Designer.cs">
+      <DependentUpon>ucOrder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucPayment.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucPayment.Designer.cs">
+      <DependentUpon>ucPayment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucREport.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucREport.Designer.cs">
+      <DependentUpon>ucREport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucTopUp.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucTopUp.Designer.cs">
+      <DependentUpon>ucTopUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ucViewOrder.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ucViewOrder.Designer.cs">
+      <DependentUpon>ucViewOrder.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm Cashire Ut.resx">
+      <DependentUpon>Frm Cashire Ut.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAdmin.resx">
+      <DependentUpon>FrmAdmin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmAdminNav.resx">
+      <DependentUpon>FrmAdminNav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmCashire.resx">
+      <DependentUpon>FrmCashire.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmCashireNav.resx">
+      <DependentUpon>FrmCashireNav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmChangePass.resx">
+      <DependentUpon>FrmChangePass.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmChef.resx">
+      <DependentUpon>FrmChef.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmChefNav.resx">
+      <DependentUpon>FrmChefNav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmManageMenu.resx">
+      <DependentUpon>FrmManageMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMember.resx">
+      <DependentUpon>FrmMember.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMemberNav.resx">
+      <DependentUpon>FrmMemberNav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmMenageEmployee.resx">
+      <DependentUpon>FrmMenageEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmOrder.resx">
+      <DependentUpon>FrmOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmPembeli.resx">
+      <DependentUpon>FrmPembeli.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmViewOrder.resx">
+      <DependentUpon>FrmViewOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="ucChangePass.resx">
+      <DependentUpon>ucChangePass.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucManageEmployee.resx">
+      <DependentUpon>ucManageEmployee.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucMax.resx">
+      <DependentUpon>ucMax.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucMenageMember.resx">
+      <DependentUpon>ucMenageMember.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucMenageMenu.resx">
+      <DependentUpon>ucMenageMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucOrder.resx">
+      <DependentUpon>ucOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucPayment.resx">
+      <DependentUpon>ucPayment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucREport.resx">
+      <DependentUpon>ucREport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucTopUp.resx">
+      <DependentUpon>ucTopUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ucViewOrder.resx">
+      <DependentUpon>ucViewOrder.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="foto\Panipuri.jpeg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+<!-- Primary DarkSlateBlue -->
+<color name="dsb_primary">#483D8B</color> <!-- darkslateblue -->
+
+<!-- Variasi gelap -->
+<color name="dsb_dark1">#3F367D</color>
+<color name="dsb_dark2">#362F6E</color>
+<color name="dsb_dark3">#2D285F</color>
+
+<!-- Variasi terang -->
+<color name="dsb_light1">#5A4FA1</color>
+<color name="dsb_light2">#6C61B7</color>
+<color name="dsb_light3">#7E73CD</color>
+
+<!-- Soft / muted tones -->
+<color name="dsb_soft1">#8F87D4</color>
+<color name="dsb_soft2">#A39BDF</color>
+<color name="dsb_soft3">#B8B1EA</color>
+
+<!-- Accent warna senada -->
+<color name="dsb_accent_teal">#3FA3B4</color>
+<color name="dsb_accent_blue">#3F6FD9</color>
+<color name="dsb_accent_purple">#8A3FD9</color>
+
+<!-- Untuk background / container -->
+<color name="dsb_background">#1E1A33</color>
+
+</resources>

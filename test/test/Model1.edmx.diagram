@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="405e68e572bd43fcbbd7283d5a0cb332" Name="Diagram1">
+        <EntityTypeShape EntityType="DB_SeszModel.buku" Width="1.5" PointX="3" PointY="10.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_SeszModel.data_gambar" Width="1.5" PointX="5.25" PointY="11" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_SeszModel.peminjaman" Width="1.5" PointX="3" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_SeszModel.peminjaman_buku" Width="1.5" PointX="5.25" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_SeszModel.pengembalian" Width="1.5" PointX="5.25" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_SeszModel.siswa" Width="1.5" PointX="3" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_SeszModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_SeszModel.TB_User" Width="1.5" PointX="0.75" PointY="5" IsExpanded="true" />
+        <AssociationConnector Association="DB_SeszModel.FK_data_gambar_buku" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_SeszModel.FK_peminjaman_buku_buku" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_SeszModel.FK_pengembalian_buku" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_SeszModel.FK_peminjaman_buku_peminjaman" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_SeszModel.FK_peminjaman_TB_User" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_SeszModel.FK_pengembalian_peminjaman" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_SeszModel.FK_siswa_TB_User" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

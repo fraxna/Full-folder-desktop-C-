@@ -1,0 +1,8 @@
+D:\rodok penting\Ekskul p7\Ekskul p7\obj\Debug\Ekskul p7.csproj.AssemblyReference.cache
+D:\rodok penting\Ekskul p7\Ekskul p7\obj\Debug\Ekskul p7.csproj.CoreCompileInputs.cache
+D:\rodok penting\Ekskul p7\Ekskul p7\bin\Debug\Ekskul p7.exe.config
+D:\rodok penting\Ekskul p7\Ekskul p7\bin\Debug\Ekskul p7.exe
+D:\rodok penting\Ekskul p7\Ekskul p7\bin\Debug\Ekskul p7.pdb
+D:\rodok penting\Ekskul p7\Ekskul p7\obj\Debug\Ekskul p7.exe
+D:\rodok penting\Ekskul p7\Ekskul p7\obj\Debug\Ekskul p7.pdb
+D:\rodok penting\Ekskul p7\Ekskul p7\obj\Debug\Ekskul p7.exe.config

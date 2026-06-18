@@ -1,0 +1,14 @@
+D:\rodok penting\c#anjay\c#anjay\bin\Debug\net9.0\c#anjay.exe
+D:\rodok penting\c#anjay\c#anjay\bin\Debug\net9.0\c#anjay.deps.json
+D:\rodok penting\c#anjay\c#anjay\bin\Debug\net9.0\c#anjay.runtimeconfig.json
+D:\rodok penting\c#anjay\c#anjay\bin\Debug\net9.0\c#anjay.dll
+D:\rodok penting\c#anjay\c#anjay\bin\Debug\net9.0\c#anjay.pdb
+D:\rodok penting\c#anjay\c#anjay\obj\Debug\net9.0\c#anjay.GeneratedMSBuildEditorConfig.editorconfig
+D:\rodok penting\c#anjay\c#anjay\obj\Debug\net9.0\c#anjay.AssemblyInfoInputs.cache
+D:\rodok penting\c#anjay\c#anjay\obj\Debug\net9.0\c#anjay.AssemblyInfo.cs
+D:\rodok penting\c#anjay\c#anjay\obj\Debug\net9.0\c#anjay.csproj.CoreCompileInputs.cache
+D:\rodok penting\c#anjay\c#anjay\obj\Debug\net9.0\c#anjay.dll
+D:\rodok penting\c#anjay\c#anjay\obj\Debug\net9.0\refint\c#anjay.dll
+D:\rodok penting\c#anjay\c#anjay\obj\Debug\net9.0\c#anjay.pdb
+D:\rodok penting\c#anjay\c#anjay\obj\Debug\net9.0\c#anjay.genruntimeconfig.cache
+D:\rodok penting\c#anjay\c#anjay\obj\Debug\net9.0\ref\c#anjay.dll

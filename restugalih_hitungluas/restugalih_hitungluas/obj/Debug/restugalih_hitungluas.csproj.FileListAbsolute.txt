@@ -1,0 +1,13 @@
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\bin\Debug\restugalih_hitungluas.exe.config
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\bin\Debug\restugalih_hitungluas.exe
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\bin\Debug\restugalih_hitungluas.pdb
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\obj\Debug\restugalih_hitungluas.csproj.AssemblyReference.cache
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\obj\Debug\restugalih_hitungluas.Properties.Resources.resources
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\obj\Debug\restugalih_hitungluas.csproj.GenerateResource.cache
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\obj\Debug\restugalih_hitungluas.csproj.CoreCompileInputs.cache
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\obj\Debug\restugalih_hitungluas.exe
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\obj\Debug\restugalih_hitungluas.pdb
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\obj\Debug\restugalih_hitungluas.exe.config
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\obj\Debug\restugalih_hitungluas.Form2.resources
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\obj\Debug\restugalih_hitungluas.Form3.resources
+D:\rodok penting\restugalih_hitungluas\restugalih_hitungluas\obj\Debug\restugalih_hitungluas.Home.resources

@@ -1,0 +1,14 @@
+D:\rodok penting\ekskul1\ekskul1\bin\Debug\net9.0\ekskul1.exe
+D:\rodok penting\ekskul1\ekskul1\bin\Debug\net9.0\ekskul1.deps.json
+D:\rodok penting\ekskul1\ekskul1\bin\Debug\net9.0\ekskul1.runtimeconfig.json
+D:\rodok penting\ekskul1\ekskul1\bin\Debug\net9.0\ekskul1.dll
+D:\rodok penting\ekskul1\ekskul1\bin\Debug\net9.0\ekskul1.pdb
+D:\rodok penting\ekskul1\ekskul1\obj\Debug\net9.0\ekskul1.GeneratedMSBuildEditorConfig.editorconfig
+D:\rodok penting\ekskul1\ekskul1\obj\Debug\net9.0\ekskul1.AssemblyInfoInputs.cache
+D:\rodok penting\ekskul1\ekskul1\obj\Debug\net9.0\ekskul1.AssemblyInfo.cs
+D:\rodok penting\ekskul1\ekskul1\obj\Debug\net9.0\ekskul1.csproj.CoreCompileInputs.cache
+D:\rodok penting\ekskul1\ekskul1\obj\Debug\net9.0\ekskul1.dll
+D:\rodok penting\ekskul1\ekskul1\obj\Debug\net9.0\refint\ekskul1.dll
+D:\rodok penting\ekskul1\ekskul1\obj\Debug\net9.0\ekskul1.pdb
+D:\rodok penting\ekskul1\ekskul1\obj\Debug\net9.0\ekskul1.genruntimeconfig.cache
+D:\rodok penting\ekskul1\ekskul1\obj\Debug\net9.0\ref\ekskul1.dll

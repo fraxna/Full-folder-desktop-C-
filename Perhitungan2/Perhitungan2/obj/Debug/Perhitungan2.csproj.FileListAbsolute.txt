@@ -1,0 +1,10 @@
+D:\rodok penting\Perhitungan2\Perhitungan2\bin\Debug\Perhitungan2.exe.config
+D:\rodok penting\Perhitungan2\Perhitungan2\bin\Debug\Perhitungan2.exe
+D:\rodok penting\Perhitungan2\Perhitungan2\bin\Debug\Perhitungan2.pdb
+D:\rodok penting\Perhitungan2\Perhitungan2\obj\Debug\Perhitungan2.csproj.AssemblyReference.cache
+D:\rodok penting\Perhitungan2\Perhitungan2\obj\Debug\Perhitungan2.Form1.resources
+D:\rodok penting\Perhitungan2\Perhitungan2\obj\Debug\Perhitungan2.Properties.Resources.resources
+D:\rodok penting\Perhitungan2\Perhitungan2\obj\Debug\Perhitungan2.csproj.GenerateResource.cache
+D:\rodok penting\Perhitungan2\Perhitungan2\obj\Debug\Perhitungan2.csproj.CoreCompileInputs.cache
+D:\rodok penting\Perhitungan2\Perhitungan2\obj\Debug\Perhitungan2.exe
+D:\rodok penting\Perhitungan2\Perhitungan2\obj\Debug\Perhitungan2.pdb

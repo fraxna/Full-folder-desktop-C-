@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\rodok penting\\webPesan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|d:\\rodok penting\\webpesan\\webpesan\\pages\\order\\homemember.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|solutionrelative:webpesan\\pages\\order\\homemember.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|d:\\rodok penting\\webpesan\\webpesan\\pages\\order\\homemember.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|solutionrelative:webpesan\\pages\\order\\homemember.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|d:\\rodok penting\\webpesan\\webpesan\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|solutionrelative:webpesan\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|d:\\rodok penting\\webpesan\\webpesan\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|solutionrelative:webpesan\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|d:\\rodok penting\\webpesan\\webpesan\\pages\\order\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|solutionrelative:webpesan\\pages\\order\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|d:\\rodok penting\\webpesan\\webpesan\\pages\\order\\cpass.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|solutionrelative:webpesan\\pages\\order\\cpass.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|d:\\rodok penting\\webpesan\\webpesan\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|solutionrelative:webpesan\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|d:\\rodok penting\\webpesan\\webpesan\\pages\\order\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|solutionrelative:webpesan\\pages\\order\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|d:\\rodok penting\\webpesan\\webpesan\\pages\\order\\cpass.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{15F62E80-9744-4C6C-A710-19C1F8F58D28}|webPesan\\webPesan.csproj|solutionrelative:webpesan\\pages\\order\\cpass.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "webPesan\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "webPesan\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T00:41:00.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "cpass.cshtml.cs",
+              "DocumentMoniker": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\cpass.cshtml.cs",
+              "RelativeDocumentMoniker": "webPesan\\Pages\\order\\cpass.cshtml.cs",
+              "ToolTip": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\cpass.cshtml.cs",
+              "RelativeToolTip": "webPesan\\Pages\\order\\cpass.cshtml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-17T00:20:19.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "cpass.cshtml",
+              "DocumentMoniker": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\cpass.cshtml",
+              "RelativeDocumentMoniker": "webPesan\\Pages\\order\\cpass.cshtml",
+              "ToolTip": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\cpass.cshtml",
+              "RelativeToolTip": "webPesan\\Pages\\order\\cpass.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAADoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-17T00:13:07.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "homeMember.cshtml.cs",
+              "DocumentMoniker": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\homeMember.cshtml.cs",
+              "RelativeDocumentMoniker": "webPesan\\Pages\\order\\homeMember.cshtml.cs",
+              "ToolTip": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\homeMember.cshtml.cs",
+              "RelativeToolTip": "webPesan\\Pages\\order\\homeMember.cshtml.cs",
+              "ViewState": "AgIAAAACAAAAAAAAAAA1wBICAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T13:57:10.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "homeMember.cshtml",
+              "DocumentMoniker": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\homeMember.cshtml",
+              "RelativeDocumentMoniker": "webPesan\\Pages\\order\\homeMember.cshtml",
+              "ToolTip": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\homeMember.cshtml",
+              "RelativeToolTip": "webPesan\\Pages\\order\\homeMember.cshtml",
+              "ViewState": "AgIAAGQBAAAAAAAAAAAiwIQBAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T13:46:14.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "koneksi.cs",
+              "DocumentMoniker": "D:\\rodok penting\\webPesan\\webPesan\\koneksi.cs",
+              "RelativeDocumentMoniker": "webPesan\\koneksi.cs",
+              "ToolTip": "D:\\rodok penting\\webPesan\\webPesan\\koneksi.cs",
+              "RelativeToolTip": "webPesan\\koneksi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T14:22:24.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "login.cshtml.cs",
+              "DocumentMoniker": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\login.cshtml.cs",
+              "RelativeDocumentMoniker": "webPesan\\Pages\\order\\login.cshtml.cs",
+              "ToolTip": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\login.cshtml.cs",
+              "RelativeToolTip": "webPesan\\Pages\\order\\login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T12:50:51.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "login.cshtml",
+              "DocumentMoniker": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\login.cshtml",
+              "RelativeDocumentMoniker": "webPesan\\Pages\\order\\login.cshtml",
+              "ToolTip": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\order\\login.cshtml",
+              "RelativeToolTip": "webPesan\\Pages\\order\\login.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAG4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:34:35.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "webPesan\\Pages\\Index.cshtml",
+              "ToolTip": "D:\\rodok penting\\webPesan\\webPesan\\Pages\\Index.cshtml",
+              "RelativeToolTip": "webPesan\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-13T12:32:56.584Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

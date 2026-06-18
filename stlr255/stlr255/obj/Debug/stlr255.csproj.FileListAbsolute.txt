@@ -1,0 +1,2 @@
+D:\rodok penting\stlr255\stlr255\obj\Debug\stlr255.csproj.AssemblyReference.cache
+D:\rodok penting\stlr255\stlr255\obj\Debug\stlr255.csproj.CoreCompileInputs.cache

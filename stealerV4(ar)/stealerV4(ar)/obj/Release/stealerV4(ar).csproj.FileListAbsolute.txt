@@ -1,0 +1,13 @@
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\bin\Release\stealerV4(ar).exe.config
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\bin\Release\stealerV4(ar).exe
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\bin\Release\stealerV4(ar).pdb
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\bin\Release\Newtonsoft.Json.dll
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\bin\Release\SuperSocket.ClientEngine.dll
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\bin\Release\WebSocket4Net.dll
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\bin\Release\Newtonsoft.Json.xml
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\obj\Release\stealerV4(ar).csproj.AssemblyReference.cache
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\obj\Release\stealerV4(ar).csproj.CoreCompileInputs.cache
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\obj\Release\stealerV.47D1140B.Up2Date
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\obj\Release\stealerV4(ar).exe
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\obj\Release\stealerV4(ar).pdb
+D:\rodok penting\stealerV4(ar)\stealerV4(ar)\obj\Release\stealerV4(ar).exe.config

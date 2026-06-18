@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\rodok penting\\desainperpus_RestuGalih\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|d:\\rodok penting\\desainperpus_restugalih\\desainperpus_restugalih\\peminjamanbuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|solutionrelative:desainperpus_restugalih\\peminjamanbuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_restugalih\\peminjamanbuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|solutionrelative:desainperpus_restugalih\\peminjamanbuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_restugalih\\masterbuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|solutionrelative:desainperpus_restugalih\\masterbuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_restugalih\\ademin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|solutionrelative:desainperpus_restugalih\\ademin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_restugalih\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|solutionrelative:desainperpus_restugalih\\koneksi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_restugalih\\masterbuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|solutionrelative:desainperpus_restugalih\\masterbuku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_restugalih\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|solutionrelative:desainperpus_restugalih\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_restugalih\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{36FF8F48-F44C-4689-9CE4-28E54A19205F}|desainperpus_RestuGalih\\desainperpus_RestuGalih.csproj|solutionrelative:desainperpus_restugalih\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "peminjamanbuku.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\peminjamanbuku.cs",
+              "RelativeDocumentMoniker": "desainperpus_RestuGalih\\peminjamanbuku.cs",
+              "ToolTip": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\peminjamanbuku.cs [Design]",
+              "RelativeToolTip": "desainperpus_RestuGalih\\peminjamanbuku.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:34:54.951Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "peminjamanbuku.cs",
+              "DocumentMoniker": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\peminjamanbuku.cs",
+              "RelativeDocumentMoniker": "desainperpus_RestuGalih\\peminjamanbuku.cs",
+              "ToolTip": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\peminjamanbuku.cs",
+              "RelativeToolTip": "desainperpus_RestuGalih\\peminjamanbuku.cs",
+              "ViewState": "AgIAAKgBAAAAAAAAAAASwL0BAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:32:15.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ademin.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\ademin.cs",
+              "RelativeDocumentMoniker": "desainperpus_RestuGalih\\ademin.cs",
+              "ToolTip": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\ademin.cs [Design]",
+              "RelativeToolTip": "desainperpus_RestuGalih\\ademin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:07:39.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "masterbuku.cs",
+              "DocumentMoniker": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\masterbuku.cs",
+              "RelativeDocumentMoniker": "desainperpus_RestuGalih\\masterbuku.cs",
+              "ToolTip": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\masterbuku.cs",
+              "RelativeToolTip": "desainperpus_RestuGalih\\masterbuku.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAiwLEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T05:50:24.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "masterbuku.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\masterbuku.cs",
+              "RelativeDocumentMoniker": "desainperpus_RestuGalih\\masterbuku.cs",
+              "ToolTip": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\masterbuku.cs [Design]",
+              "RelativeToolTip": "desainperpus_RestuGalih\\masterbuku.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T05:50:22.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "koneksi.cs",
+              "DocumentMoniker": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\koneksi.cs",
+              "RelativeDocumentMoniker": "desainperpus_RestuGalih\\koneksi.cs",
+              "ToolTip": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\koneksi.cs",
+              "RelativeToolTip": "desainperpus_RestuGalih\\koneksi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:44:31.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "login.cs",
+              "DocumentMoniker": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\login.cs",
+              "RelativeDocumentMoniker": "desainperpus_RestuGalih\\login.cs",
+              "ToolTip": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\login.cs",
+              "RelativeToolTip": "desainperpus_RestuGalih\\login.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAASwFIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:46:13.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "login.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\login.cs",
+              "RelativeDocumentMoniker": "desainperpus_RestuGalih\\login.cs",
+              "ToolTip": "D:\\rodok penting\\desainperpus_RestuGalih\\desainperpus_RestuGalih\\login.cs [Design]",
+              "RelativeToolTip": "desainperpus_RestuGalih\\login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T12:46:10.434Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

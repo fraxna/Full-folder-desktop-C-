@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="DB_SeszModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="buku">
+    <Key>
+      <PropertyRef Name="id_buku" />
+    </Key>
+    <Property Name="id_buku" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="judul_buku" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="pengarang" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="penerbit" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="tahun_terbit" Type="Int32" Nullable="false" />
+    <Property Name="stok" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="data_gambar" Relationship="Self.FK_data_gambar_buku" FromRole="buku" ToRole="data_gambar" />
+    <NavigationProperty Name="peminjaman_buku" Relationship="Self.FK_peminjaman_buku_buku" FromRole="buku" ToRole="peminjaman_buku" />
+    <NavigationProperty Name="pengembalian" Relationship="Self.FK_pengembalian_buku" FromRole="buku" ToRole="pengembalian" />
+  </EntityType>
+  <EntityType Name="data_gambar">
+    <Key>
+      <PropertyRef Name="id_buku" />
+    </Key>
+    <Property Name="id_buku" Type="Int32" Nullable="false" />
+    <Property Name="gambar" Type="Binary" MaxLength="Max" FixedLength="false" />
+    <NavigationProperty Name="buku" Relationship="Self.FK_data_gambar_buku" FromRole="data_gambar" ToRole="buku" />
+  </EntityType>
+  <EntityType Name="peminjaman">
+    <Key>
+      <PropertyRef Name="id_peminjaman" />
+    </Key>
+    <Property Name="id_peminjaman" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="id_user" Type="Int32" />
+    <Property Name="tgl_pinjam" Type="DateTime" Precision="0" />
+    <Property Name="tgl_kembali" Type="DateTime" Precision="0" />
+    <Property Name="durasi_pinjam" Type="Int32" />
+    <Property Name="denda" Type="Int32" />
+    <NavigationProperty Name="peminjaman_buku" Relationship="Self.FK_peminjaman_buku_peminjaman" FromRole="peminjaman" ToRole="peminjaman_buku" />
+    <NavigationProperty Name="TB_User" Relationship="Self.FK_peminjaman_TB_User" FromRole="peminjaman" ToRole="TB_User" />
+    <NavigationProperty Name="pengembalian" Relationship="Self.FK_pengembalian_peminjaman" FromRole="peminjaman" ToRole="pengembalian" />
+  </EntityType>
+  <EntityType Name="peminjaman_buku">
+    <Key>
+      <PropertyRef Name="id_peminjaman_buku" />
+    </Key>
+    <Property Name="id_peminjaman_buku" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="id_peminjaman" Type="Int32" />
+    <Property Name="id_buku" Type="Int32" Nullable="false" />
+    <Property Name="jml_pinjam" Type="Int32" Nullable="false" />
+    <NavigationProperty Name="buku" Relationship="Self.FK_peminjaman_buku_buku" FromRole="peminjaman_buku" ToRole="buku" />
+    <NavigationProperty Name="peminjaman" Relationship="Self.FK_peminjaman_buku_peminjaman" FromRole="peminjaman_buku" ToRole="peminjaman" />
+  </EntityType>
+  <EntityType Name="pengembalian">
+    <Key>
+      <PropertyRef Name="id_pengembalian" />
+    </Key>
+    <Property Name="id_pengembalian" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="id_peminjaman" Type="Int32" Nullable="false" />
+    <Property Name="id_buku" Type="Int32" Nullable="false" />
+    <Property Name="tgl_kembali" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="denda" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="buku" Relationship="Self.FK_pengembalian_buku" FromRole="pengembalian" ToRole="buku" />
+    <NavigationProperty Name="peminjaman" Relationship="Self.FK_pengembalian_peminjaman" FromRole="pengembalian" ToRole="peminjaman" />
+  </EntityType>
+  <EntityType Name="siswa">
+    <Key>
+      <PropertyRef Name="id_siswa" />
+    </Key>
+    <Property Name="id_siswa" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="id_user" Type="Int32" Nullable="false" />
+    <Property Name="nis" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="kelas" Type="String" MaxLength="12" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="alamat" Type="String" MaxLength="20" FixedLength="false" Unicode="true" Nullable="false" />
+    <NavigationProperty Name="TB_User" Relationship="Self.FK_siswa_TB_User" FromRole="siswa" ToRole="TB_User" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="String" MaxLength="128" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="principal_id" Type="Int32" Nullable="false" />
+    <Property Name="diagram_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="version" Type="Int32" />
+    <Property Name="definition" Type="Binary" MaxLength="Max" FixedLength="false" />
+  </EntityType>
+  <EntityType Name="TB_User">
+    <Key>
+      <PropertyRef Name="id_user" />
+    </Key>
+    <Property Name="id_user" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="nama" Type="String" MaxLength="25" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="role" Type="String" MaxLength="10" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="email" Type="String" MaxLength="25" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="no_telp" Type="String" MaxLength="15" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="username" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="password" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <NavigationProperty Name="peminjaman" Relationship="Self.FK_peminjaman_TB_User" FromRole="TB_User" ToRole="peminjaman" />
+    <NavigationProperty Name="siswa" Relationship="Self.FK_siswa_TB_User" FromRole="TB_User" ToRole="siswa" />
+  </EntityType>
+  <Association Name="FK_data_gambar_buku">
+    <End Role="buku" Type="Self.buku" Multiplicity="1" />
+    <End Role="data_gambar" Type="Self.data_gambar" Multiplicity="0..1" />
+    <ReferentialConstraint>
+      <Principal Role="buku">
+        <PropertyRef Name="id_buku" />
+      </Principal>
+      <Dependent Role="data_gambar">
+        <PropertyRef Name="id_buku" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_peminjaman_buku_buku">
+    <End Role="buku" Type="Self.buku" Multiplicity="1" />
+    <End Role="peminjaman_buku" Type="Self.peminjaman_buku" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="buku">
+        <PropertyRef Name="id_buku" />
+      </Principal>
+      <Dependent Role="peminjaman_buku">
+        <PropertyRef Name="id_buku" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_pengembalian_buku">
+    <End Role="buku" Type="Self.buku" Multiplicity="1" />
+    <End Role="pengembalian" Type="Self.pengembalian" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="buku">
+        <PropertyRef Name="id_buku" />
+      </Principal>
+      <Dependent Role="pengembalian">
+        <PropertyRef Name="id_buku" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_peminjaman_buku_peminjaman">
+    <End Role="peminjaman" Type="Self.peminjaman" Multiplicity="0..1" />
+    <End Role="peminjaman_buku" Type="Self.peminjaman_buku" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="peminjaman">
+        <PropertyRef Name="id_peminjaman" />
+      </Principal>
+      <Dependent Role="peminjaman_buku">
+        <PropertyRef Name="id_peminjaman" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_peminjaman_TB_User">
+    <End Role="TB_User" Type="Self.TB_User" Multiplicity="0..1" />
+    <End Role="peminjaman" Type="Self.peminjaman" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_User">
+        <PropertyRef Name="id_user" />
+      </Principal>
+      <Dependent Role="peminjaman">
+        <PropertyRef Name="id_user" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_pengembalian_peminjaman">
+    <End Role="peminjaman" Type="Self.peminjaman" Multiplicity="1" />
+    <End Role="pengembalian" Type="Self.pengembalian" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="peminjaman">
+        <PropertyRef Name="id_peminjaman" />
+      </Principal>
+      <Dependent Role="pengembalian">
+        <PropertyRef Name="id_peminjaman" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_siswa_TB_User">
+    <End Role="TB_User" Type="Self.TB_User" Multiplicity="1" />
+    <End Role="siswa" Type="Self.siswa" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="TB_User">
+        <PropertyRef Name="id_user" />
+      </Principal>
+      <Dependent Role="siswa">
+        <PropertyRef Name="id_user" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="DB_SeszEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="buku" EntityType="Self.buku" />
+    <EntitySet Name="data_gambar" EntityType="Self.data_gambar" />
+    <EntitySet Name="peminjaman" EntityType="Self.peminjaman" />
+    <EntitySet Name="peminjaman_buku" EntityType="Self.peminjaman_buku" />
+    <EntitySet Name="pengembalian" EntityType="Self.pengembalian" />
+    <EntitySet Name="siswa" EntityType="Self.siswa" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" />
+    <EntitySet Name="TB_User" EntityType="Self.TB_User" />
+    <AssociationSet Name="FK_data_gambar_buku" Association="Self.FK_data_gambar_buku">
+      <End Role="buku" EntitySet="buku" />
+      <End Role="data_gambar" EntitySet="data_gambar" />
+    </AssociationSet>
+    <AssociationSet Name="FK_peminjaman_buku_buku" Association="Self.FK_peminjaman_buku_buku">
+      <End Role="buku" EntitySet="buku" />
+      <End Role="peminjaman_buku" EntitySet="peminjaman_buku" />
+    </AssociationSet>
+    <AssociationSet Name="FK_pengembalian_buku" Association="Self.FK_pengembalian_buku">
+      <End Role="buku" EntitySet="buku" />
+      <End Role="pengembalian" EntitySet="pengembalian" />
+    </AssociationSet>
+    <AssociationSet Name="FK_peminjaman_buku_peminjaman" Association="Self.FK_peminjaman_buku_peminjaman">
+      <End Role="peminjaman" EntitySet="peminjaman" />
+      <End Role="peminjaman_buku" EntitySet="peminjaman_buku" />
+    </AssociationSet>
+    <AssociationSet Name="FK_peminjaman_TB_User" Association="Self.FK_peminjaman_TB_User">
+      <End Role="TB_User" EntitySet="TB_User" />
+      <End Role="peminjaman" EntitySet="peminjaman" />
+    </AssociationSet>
+    <AssociationSet Name="FK_pengembalian_peminjaman" Association="Self.FK_pengembalian_peminjaman">
+      <End Role="peminjaman" EntitySet="peminjaman" />
+      <End Role="pengembalian" EntitySet="pengembalian" />
+    </AssociationSet>
+    <AssociationSet Name="FK_siswa_TB_User" Association="Self.FK_siswa_TB_User">
+      <End Role="TB_User" EntitySet="TB_User" />
+      <End Role="siswa" EntitySet="siswa" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

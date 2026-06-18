@@ -1,0 +1,11 @@
+﻿body {
+    margin: 0;
+    font-family: cursive;
+}
+
+.pilih{
+    text-align: center;
+    width: 100%;
+    background-color: cadetblue;
+    border: 10px;
+}

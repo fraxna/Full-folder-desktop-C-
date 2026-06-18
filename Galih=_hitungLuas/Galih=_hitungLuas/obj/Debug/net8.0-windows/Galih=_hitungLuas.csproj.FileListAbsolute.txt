@@ -1,0 +1,16 @@
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\bin\Debug\net8.0-windows\Galih=_hitungLuas.exe
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\bin\Debug\net8.0-windows\Galih=_hitungLuas.deps.json
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\bin\Debug\net8.0-windows\Galih=_hitungLuas.runtimeconfig.json
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\bin\Debug\net8.0-windows\Galih=_hitungLuas.dll
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\bin\Debug\net8.0-windows\Galih=_hitungLuas.pdb
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\Galih__hitungLuas.Form1.resources
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\Galih=_hitungLuas.csproj.GenerateResource.cache
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\Galih=_hitungLuas.GeneratedMSBuildEditorConfig.editorconfig
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\Galih=_hitungLuas.AssemblyInfoInputs.cache
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\Galih=_hitungLuas.AssemblyInfo.cs
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\Galih=_hitungLuas.csproj.CoreCompileInputs.cache
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\Galih=_hitungLuas.dll
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\refint\Galih=_hitungLuas.dll
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\Galih=_hitungLuas.pdb
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\Galih=_hitungLuas.genruntimeconfig.cache
+D:\rodok penting\Galih=_hitungLuas\Galih=_hitungLuas\obj\Debug\net8.0-windows\ref\Galih=_hitungLuas.dll

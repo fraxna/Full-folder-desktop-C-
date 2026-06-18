@@ -1,0 +1,34 @@
+﻿@page
+@model web_anjay_mabar.Pages.moreModel
+@{
+}
+
+
+<div>
+	<h1><strong>Daftar Member Baru</strong></h1><br/>
+	<form method="post">
+		<label>Nama</label>
+		<input type="text" name="nama" /><br />
+		<label>Umur</label>
+		<input type="date" name="ttl" />
+		<label>Id Game</label>
+		<input type="text" name="ID"/><br />
+		<label>Nama In Game</label>
+		<input type="text" name="ingame"/><br />
+		<label>Role</label>
+		<select name="role">
+			<option value="Roam">Roam</option>
+			<option value="Mage">Mage</option>
+			<option value="Exp Lane">Exp Lane</option>
+			<option value="Gold Lane">Gold Lane</option>
+			<option value="Jungler">Jungler</option>
+		</select><br />
+		<label>Rank</label>
+		<select name="rank">
+			<option value="Epic">Epic</option>
+			<option value="Legend">Legend</option>
+			<option value="Mythic">Mythic</option>
+		</select><br />
+		<button type="submit">Join</button>
+	</form>
+</div>

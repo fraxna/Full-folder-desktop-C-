@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "webPesan.Controllers.AuthLogin",
+    "Method": "LoginMem",
+    "RelativePath": "api/AuthLogin/LoginMem",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webPesan.Controllers.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webPesan.Controllers.CekPesan",
+    "Method": "cekPesan",
+    "RelativePath": "api/CekPesan/cekPesan",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webPesan.Controllers.Cpass",
+    "Method": "Cpassword",
+    "RelativePath": "api/Cpass/Cpassword",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webPesan.Controllers.requestCpass",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webPesan.Controllers.Order",
+    "Method": "showPilih",
+    "RelativePath": "api/Order",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webPesan.Controllers.Order",
+    "Method": "DeleteFoto",
+    "RelativePath": "api/Order",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "webPesan.Controllers.Order",
+    "Method": "loadGambar",
+    "RelativePath": "api/Order",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

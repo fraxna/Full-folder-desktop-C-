@@ -1,0 +1,88 @@
+﻿@page
+@model webPesan.Pages.order.cpassModel
+@{
+}
+
+<style>
+	.body{
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		min-height: 100vh;
+		margin: 0;
+	}
+	.main{
+		display: block;
+		font-family: cursive;
+		width: 40%;
+		height: fit-content;
+		border-radius: 20px;
+		padding: 6%;
+		background-color: darkcyan;
+	}
+	.main>h2{
+		color: white;
+		justify-self: center;
+		margin: 0 auto;
+		font-weight: bolder;
+		margin-bottom: 2vh
+	}
+	.main>form>label{
+		margin-left: 5%;
+		font-size: 18px;
+		font-weight: bolder;
+		color: white;
+	}
+	.main>form>input{
+		font-family: cursive;
+		font-size: 16px;
+		font-weight: bold;
+		margin: 2vh auto;
+		border-radius: 10px;
+		border: none;
+		width: 100%;
+		height: 6vh;
+	}
+	.main>form>input:hover{
+		transform: scale(1.1);
+		transition-duration: 0.5s;
+	}
+	.main>form>button{
+		margin: 5vh auto;
+		width: 100%;
+		height: 8vh;
+		border: none;
+		font-family: cursive;
+		border-radius: 10px;
+		background-color: white;
+		color: darkcyan;
+		font-size: 28px;
+		font-weight: bolder;
+	}
+	.main>form>button:hover{
+		transform: scale(1.1);
+		transition-duration: 0.5s;
+	}
+</style>
+
+<div class="body">
+	<div class="main">
+		<h2>Form Change Password</h2>
+		<form method="post">
+			<label>Old Password</label>
+			<input type="text" name="pOld" />
+			<label>New Password</label>
+			<input type="text" name="pNew" />
+			<label>Confirm Password</label>
+			<input type="text" name="pConfirm" />
+			<button type="submit" asp-page-handler="Cpasss">Save</button>
+		</form>
+	</div>
+</div>
+
+@if (TempData["mm"] != null)
+{
+	<script>
+		alert('@TempData["mm"]');
+	</script>
+}

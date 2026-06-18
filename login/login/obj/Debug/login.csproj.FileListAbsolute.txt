@@ -1,0 +1,12 @@
+D:\rodok penting\login\login\bin\Debug\login.exe.config
+D:\rodok penting\login\login\bin\Debug\login.exe
+D:\rodok penting\login\login\bin\Debug\login.pdb
+D:\rodok penting\login\login\obj\Debug\login.csproj.AssemblyReference.cache
+D:\rodok penting\login\login\obj\Debug\login.Form1.resources
+D:\rodok penting\login\login\obj\Debug\login.Properties.Resources.resources
+D:\rodok penting\login\login\obj\Debug\login.csproj.GenerateResource.cache
+D:\rodok penting\login\login\obj\Debug\login.csproj.CoreCompileInputs.cache
+D:\rodok penting\login\login\obj\Debug\login.exe
+D:\rodok penting\login\login\obj\Debug\login.pdb
+D:\rodok penting\login\login\obj\Debug\login.exe.config
+D:\rodok penting\login\login\obj\Debug\login.Form2.resources

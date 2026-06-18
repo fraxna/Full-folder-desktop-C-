@@ -1,0 +1,8 @@
+D:\rodok penting\kontol\kontol\bin\Debug\kontol.exe.config
+D:\rodok penting\kontol\kontol\bin\Debug\kontol.exe
+D:\rodok penting\kontol\kontol\bin\Debug\kontol.pdb
+D:\rodok penting\kontol\kontol\obj\Debug\kontol.csproj.AssemblyReference.cache
+D:\rodok penting\kontol\kontol\obj\Debug\kontol.csproj.CoreCompileInputs.cache
+D:\rodok penting\kontol\kontol\obj\Debug\kontol.exe
+D:\rodok penting\kontol\kontol\obj\Debug\kontol.pdb
+D:\rodok penting\kontol\kontol\obj\Debug\kontol.exe.config

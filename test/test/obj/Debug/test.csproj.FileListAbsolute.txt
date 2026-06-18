@@ -1,0 +1,14 @@
+D:\rodok penting\test\test\bin\Debug\test.exe.config
+D:\rodok penting\test\test\bin\Debug\test.exe
+D:\rodok penting\test\test\bin\Debug\test.pdb
+D:\rodok penting\test\test\bin\Debug\EntityFramework.dll
+D:\rodok penting\test\test\bin\Debug\EntityFramework.xml
+D:\rodok penting\test\test\obj\Debug\test.csproj.AssemblyReference.cache
+D:\rodok penting\test\test\obj\Debug\test.Properties.Resources.resources
+D:\rodok penting\test\test\obj\Debug\test.csproj.GenerateResource.cache
+D:\rodok penting\test\test\obj\Debug\test.csproj.CoreCompileInputs.cache
+D:\rodok penting\test\test\obj\Debug\test.csproj.Up2Date
+D:\rodok penting\test\test\obj\Debug\test.exe
+D:\rodok penting\test\test\obj\Debug\test.pdb
+D:\rodok penting\test\test\obj\Debug\test.exe.config
+D:\rodok penting\test\test\obj\Debug\test.Form1.resources

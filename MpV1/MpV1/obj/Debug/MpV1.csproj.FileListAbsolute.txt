@@ -1,0 +1,10 @@
+D:\rodok penting\MpV1\MpV1\bin\Debug\MpV1.exe.config
+D:\rodok penting\MpV1\MpV1\bin\Debug\MpV1.exe
+D:\rodok penting\MpV1\MpV1\bin\Debug\MpV1.pdb
+D:\rodok penting\MpV1\MpV1\obj\Debug\MpV1.csproj.AssemblyReference.cache
+D:\rodok penting\MpV1\MpV1\obj\Debug\MpV1.Form1.resources
+D:\rodok penting\MpV1\MpV1\obj\Debug\MpV1.Properties.Resources.resources
+D:\rodok penting\MpV1\MpV1\obj\Debug\MpV1.csproj.GenerateResource.cache
+D:\rodok penting\MpV1\MpV1\obj\Debug\MpV1.csproj.CoreCompileInputs.cache
+D:\rodok penting\MpV1\MpV1\obj\Debug\MpV1.exe
+D:\rodok penting\MpV1\MpV1\obj\Debug\MpV1.pdb

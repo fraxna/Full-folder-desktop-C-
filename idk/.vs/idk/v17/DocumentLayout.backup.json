@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\rodok penting\\idk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1173B894-37B2-414D-B839-7A067BD66ACC}|idk\\idk.csproj|d:\\rodok penting\\idk\\idk\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1173B894-37B2-414D-B839-7A067BD66ACC}|idk\\idk.csproj|solutionrelative:idk\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\rodok penting\\idk\\idk\\Form1.cs",
+              "RelativeDocumentMoniker": "idk\\Form1.cs",
+              "ToolTip": "D:\\rodok penting\\idk\\idk\\Form1.cs [Design]",
+              "RelativeToolTip": "idk\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:43:15.07Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

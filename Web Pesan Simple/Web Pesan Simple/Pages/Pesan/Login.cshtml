@@ -1,0 +1,26 @@
+﻿@page
+@model Web_Pesan_Simple.Pages.Pesan.LoginModel
+@{
+	Layout = null;
+}
+
+<body>
+	<div id="Login">
+		<h2>Login Page</h2>
+		<form method="post">
+			<label>Email</label>
+			<input type="text" required name="Email" />
+			<label>Password</label>
+			<input type="password" required name="Password" />
+			<button type="submit" asp-page-handler="Login">Login</button>
+		</form>
+	</div>
+</body>
+
+
+@if (TempData["Login"] != null)
+{
+	<script>
+		alert('@TempData["Login"]');
+	</script>
+}

@@ -1,0 +1,13 @@
+D:\rodok penting\stealerV3\stealerV3\bin\Release\stealerV3.exe.config
+D:\rodok penting\stealerV3\stealerV3\bin\Release\stealerV3.exe
+D:\rodok penting\stealerV3\stealerV3\bin\Release\stealerV3.pdb
+D:\rodok penting\stealerV3\stealerV3\bin\Release\Newtonsoft.Json.dll
+D:\rodok penting\stealerV3\stealerV3\bin\Release\Newtonsoft.Json.xml
+D:\rodok penting\stealerV3\stealerV3\obj\Release\stealerV3.csproj.AssemblyReference.cache
+D:\rodok penting\stealerV3\stealerV3\obj\Release\stealerV3.csproj.CoreCompileInputs.cache
+D:\rodok penting\stealerV3\stealerV3\obj\Release\stealerV3.csproj.Up2Date
+D:\rodok penting\stealerV3\stealerV3\obj\Release\stealerV3.exe
+D:\rodok penting\stealerV3\stealerV3\obj\Release\stealerV3.pdb
+D:\rodok penting\stealerV3\stealerV3\obj\Release\stealerV3.exe.config
+D:\rodok penting\stealerV3\stealerV3\bin\Release\SuperSocket.ClientEngine.dll
+D:\rodok penting\stealerV3\stealerV3\bin\Release\WebSocket4Net.dll
